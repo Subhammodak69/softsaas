@@ -45,19 +45,21 @@ export function Services() {
 }
 
 export function ProjectVisual({ project, laptopFrame = false }) {
-  if (laptopFrame && project.browserUrl && project.thumbnail && project.thumbnail !== '/') {
+  if (laptopFrame && (project.browserUrl || project.desktopApp) && project.thumbnail && project.thumbnail !== '/') {
     return (
       <div className={`project-visual ${project.visual}`}>
-        <div className="project-laptop" aria-label={`${project.title} displayed in a laptop browser`}>
+        <div className="project-laptop" aria-label={`${project.title} displayed in a laptop ${project.desktopApp ? 'app window' : 'browser'}`}>
           <div className="laptop-screen-frame">
             <span className="laptop-camera" />
             <div className="laptop-browser">
-              <div className="laptop-toolbar">
-                <span className="laptop-controls"><i /><i /><i /></span>
-                <span className="laptop-address">{project.browserUrl}</span>
-              </div>
+              {project.browserUrl && (
+                <div className="laptop-toolbar">
+                  <span className="laptop-controls"><i /><i /><i /></span>
+                  <span className="laptop-address">{project.browserUrl}</span>
+                </div>
+              )}
               <div className="laptop-display">
-                <img src={project.thumbnail} alt={`${project.title} website`} />
+                <img src={project.thumbnail} alt={`${project.title} ${project.desktopApp ? 'desktop app' : 'website'}`} />
               </div>
             </div>
           </div>

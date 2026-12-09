@@ -498,6 +498,7 @@
       "Kivonex Cloud (licence and remote access)"
     ],
     "thumbnail": "/data/kivonex-accounts/banner/dashboard.png",
+    "desktopApp": true,
     "screenshots": [
       {
         "src": "/data/kivonex-accounts/screenshots/01-banking-import.png",
@@ -513,6 +514,36 @@
         "src": "/data/kivonex-accounts/screenshots/03-management.png",
         "alt": "Kivonex Accounts company and application management settings",
         "device": "Desktop App"
+      },
+      {
+        "src": "/data/kivonex-accounts/screenshots/mobile-dashboard.png",
+        "alt": "Kivonex Accounts mobile app dashboard",
+        "device": "Android"
+      },
+      {
+        "src": "/data/kivonex-accounts/screenshots/mobile-sales-invoice.png",
+        "alt": "Kivonex Accounts mobile app sales invoice",
+        "device": "Android"
+      },
+      {
+        "src": "/data/kivonex-accounts/screenshots/mobile-parties.png",
+        "alt": "Kivonex Accounts mobile app parties and balances",
+        "device": "Android"
+      },
+      {
+        "src": "/data/kivonex-accounts/screenshots/mobile-vouchers.png",
+        "alt": "Kivonex Accounts mobile app vouchers",
+        "device": "Android"
+      },
+      {
+        "src": "/data/kivonex-accounts/screenshots/mobile-reports.png",
+        "alt": "Kivonex Accounts mobile app reports",
+        "device": "Android"
+      },
+      {
+        "src": "/data/kivonex-accounts/screenshots/mobile-profit-loss.png",
+        "alt": "Kivonex Accounts mobile app profit and loss report",
+        "device": "Android"
       }
     ],
     "links": {
