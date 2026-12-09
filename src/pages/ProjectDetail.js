@@ -22,7 +22,8 @@ export default function ProjectDetail({ theme, toggleTheme }) {
     ? `${project.period.start}${project.period.lastUpdate ? ` — Updated ${project.period.lastUpdate}` : ''}`
     : null;
   const screenshots = project.screenshots || [];
-  const webScreenshots = screenshots.filter((screenshot) => typeof screenshot === 'string' || !/android|mobile/i.test(screenshot.device || ''));
+  const webScreenshots = screenshots.filter((screenshot) => typeof screenshot === 'string' || !/android|mobile|desktop|windows/i.test(screenshot.device || ''));
+  const desktopScreenshots = screenshots.filter((screenshot) => typeof screenshot !== 'string' && /desktop|windows/i.test(screenshot.device || ''));
   const mobileScreenshots = screenshots.filter((screenshot) => typeof screenshot !== 'string' && /android|mobile/i.test(screenshot.device || ''));
   return (
     <>
@@ -54,6 +55,23 @@ export default function ProjectDetail({ theme, toggleTheme }) {
                         <figure key={src}>
                           <img src={src} alt={alt || `${project.title} web screenshot ${screenshotIndex + 1}`} loading="lazy" />
                           {typeof screenshot !== 'string' && screenshot.device && <figcaption>{screenshot.device}</figcaption>}
+                        </figure>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+              {desktopScreenshots.length > 0 && (
+                <div className="detail-gallery-group">
+                  <h3>Desktop application</h3>
+                  <div className="detail-gallery-grid detail-gallery-grid-web">
+                    {desktopScreenshots.map((screenshot, screenshotIndex) => {
+                      const src = screenshot.src;
+                      const alt = screenshot.alt || `${project.title} desktop screenshot ${screenshotIndex + 1}`;
+                      return (
+                        <figure key={src}>
+                          <img src={src} alt={alt} loading="lazy" />
+                          {screenshot.device && <figcaption>{screenshot.device}</figcaption>}
                         </figure>
                       );
                     })}
