@@ -175,3 +175,5 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
 .laptop-display img{display:block;width:100%;height:100%;object-fit:contain}
 .laptop-base{position:relative;width:108%;height:11px;border:1px solid #9a9da4;border-top:0;border-radius:0 0 50% 50% / 0 0 100% 100%;background:linear-gradient(180deg,#c7c9ce 0%,#777b83 45%,#35383e 100%)}
 .laptop-base:after{position:absolute;top:0;left:42%;width:16%;height:3px;border-radius:0 0 5px 5px;background:linear-gradient(180deg,#858992,#b9bbc0);content:""}
+.detail-showcase .project-laptop{width:min(75%,1000px)}
+@media(max-width:639px){.detail-showcase .project-laptop{width:90%}}

@@ -39,7 +39,7 @@ export default function ProjectDetail({ theme, toggleTheme }) {
             <Link className="button button-secondary" to="/projects/">All projects</Link>
           </div>
         </section>
-        <section className="detail-showcase"><ProjectVisual project={project} /></section>
+        <section className="detail-showcase"><ProjectVisual project={project} laptopFrame /></section>
         <section className="detail-gallery">
           <div className="detail-gallery-heading"><span>Screenshots</span><h2>Inside the project.</h2></div>
           {screenshots.length > 0 ? (
