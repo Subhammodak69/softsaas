@@ -588,6 +588,41 @@
         "src": "/data/onechatting/screenshots/07-product-catalogs.png",
         "alt": "OneChatting WhatsApp product catalogs",
         "device": "Web App"
+      },
+      {
+        "src": "/data/onechatting/screenshots/mobile-contacts.jpg",
+        "alt": "OneChatting mobile app contacts list",
+        "device": "Android"
+      },
+      {
+        "src": "/data/onechatting/screenshots/mobile-cases.jpg",
+        "alt": "OneChatting mobile app case management",
+        "device": "Android"
+      },
+      {
+        "src": "/data/onechatting/screenshots/mobile-create-contact.jpg",
+        "alt": "OneChatting mobile app create contact form",
+        "device": "Android"
+      },
+      {
+        "src": "/data/onechatting/screenshots/mobile-conversation.jpg",
+        "alt": "OneChatting mobile app customer conversation",
+        "device": "Android"
+      },
+      {
+        "src": "/data/onechatting/screenshots/mobile-new-chat.jpg",
+        "alt": "OneChatting mobile app start new chat",
+        "device": "Android"
+      },
+      {
+        "src": "/data/onechatting/screenshots/mobile-chats.jpg",
+        "alt": "OneChatting mobile app chats inbox",
+        "device": "Android"
+      },
+      {
+        "src": "/data/onechatting/screenshots/mobile-dashboard.jpg",
+        "alt": "OneChatting mobile app workspace dashboard",
+        "device": "Android"
       }
     ],
     "links": {
