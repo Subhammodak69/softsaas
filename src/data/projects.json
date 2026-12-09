@@ -100,6 +100,36 @@
         "src": "/data/gantabyaa/screenshots/06-tour-details.png",
         "alt": "Gantabyaa tour details page",
         "device": "Web App"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/mobile-login.jpg",
+        "alt": "Gantabyaa mobile app sign-in screen",
+        "device": "Android"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/mobile-profile.jpg",
+        "alt": "Gantabyaa mobile app profile and account screen",
+        "device": "Android"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/mobile-tour-details.jpg",
+        "alt": "Gantabyaa mobile app tour details and itinerary",
+        "device": "Android"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/mobile-home.jpg",
+        "alt": "Gantabyaa mobile app home and destination screen",
+        "device": "Android"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/mobile-tours.jpg",
+        "alt": "Gantabyaa mobile app tour listings",
+        "device": "Android"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/mobile-customisation.jpg",
+        "alt": "Gantabyaa mobile app trip customisation form",
+        "device": "Android"
       }
     ],
     "links": {
