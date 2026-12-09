@@ -3,6 +3,7 @@ import Footer from '../components/layout/Footer';
 import { Hero, Stats, Services, Projects, Process, Pricing, Contact } from '../components/sections/HomeSections';
 import testimonials from '../data/testimonials.json';
 import { FiArrowRight } from 'react-icons/fi';
+import { Link } from 'react-router-dom';
 
 export default function Home({ theme, toggleTheme }) {
   return (
@@ -14,7 +15,7 @@ export default function Home({ theme, toggleTheme }) {
         <Contact />
       </main>
       <Footer />
-      <a className="sticky-mobile-cta" href="#contact">Get a Quote <FiArrowRight /></a>
+      <Link className="sticky-mobile-cta" to="/contact/">Get a Quote <FiArrowRight /></Link>
     </>
   );
 }

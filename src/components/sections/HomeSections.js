@@ -21,7 +21,7 @@ export function Hero() {
         <div className="eyebrow"><span /> Independent digital team</div>
         <h1>We build <span className="gradient-text">digital experiences</span> that move brands forward.</h1>
         <p>{site.heroText}</p>
-        <div className="hero-buttons"><a className="button" href="#projects">View Projects <FiArrowRight /></a><a className="button button-secondary" href="#contact">Get a Quote</a></div>
+        <div className="hero-buttons"><Link className="button" to="/projects/">View Projects <FiArrowRight /></Link><Link className="button button-secondary" to="/contact/">Get a Quote</Link></div>
       </motion.div>
       <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.9, rotate: 2 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} transition={{ duration: 0.8, delay: 0.15 }}>
         <div className="orb orb-one" /><div className="orb orb-two" />
@@ -61,7 +61,7 @@ export function Process() {
 }
 
 export function Pricing() {
-  return <section className="section" id="pricing"><SectionTitle eyebrow="Simple pricing" title={<>Choose a plan that <span className="gradient-text">fits.</span></>} text="Clear starting points, with custom quotes whenever your idea needs something unique." /><div className="pricing-grid">{pricing.map((tier) => <article className={`pricing-card ${tier.popular ? 'popular' : ''}`} key={tier.id}>{tier.popular && <div className="popular-label">Most popular</div>}<h3>{tier.name}</h3><p className="tier-tagline">{tier.tagline}</p><div className="tier-price">{tier.currency && <small>{tier.currency}</small>}<strong>{tier.price}</strong></div><span className="billing">{tier.billing}</span><div className="tier-divider" /><ul>{tier.features.map((feature) => <li key={feature}><FiCheck /> {feature}</li>)}</ul><a className={`button ${tier.popular ? '' : 'button-secondary'}`} href="#contact">{tier.cta} <FiArrowRight /></a></article>)}</div><p className="quote-note">Need something else? <a href="#contact">Request a custom quote</a></p></section>;
+  return <section className="section" id="pricing"><SectionTitle eyebrow="Simple pricing" title={<>Choose a plan that <span className="gradient-text">fits.</span></>} text="Clear starting points, with custom quotes whenever your idea needs something unique." /><div className="pricing-grid">{pricing.map((tier) => <article className={`pricing-card ${tier.popular ? 'popular' : ''}`} key={tier.id}>{tier.popular && <div className="popular-label">Most popular</div>}<h3>{tier.name}</h3><p className="tier-tagline">{tier.tagline}</p><div className="tier-price">{tier.currency && <small>{tier.currency}</small>}<strong>{tier.price}</strong></div><span className="billing">{tier.billing}</span><div className="tier-divider" /><ul>{tier.features.map((feature) => <li key={feature}><FiCheck /> {feature}</li>)}</ul><Link className={`button ${tier.popular ? '' : 'button-secondary'}`} to="/contact/">{tier.cta} <FiArrowRight /></Link></article>)}</div><p className="quote-note">Need something else? <Link to="/contact/">Request a custom quote</Link></p></section>;
 }
 
 export function Contact() {

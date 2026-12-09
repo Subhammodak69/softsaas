@@ -24,7 +24,13 @@ function useScrollEffects() {
 export default function Navbar({ theme, toggleTheme }) {
   const [open, setOpen] = useState(false);
   const { hidden, progress } = useScrollEffects();
-  const links = ['Home', 'Services', 'Projects', 'Pricing', 'Contact'];
+  const links = [
+    ['Home', '/'],
+    ['Services', '/services/'],
+    ['Projects', '/projects/'],
+    ['Pricing', '/pricing/'],
+    ['Contact', '/contact/']
+  ];
   return (
     <>
       <div className="scroll-progress" style={{ width: `${progress}%` }} />
@@ -33,13 +39,13 @@ export default function Navbar({ theme, toggleTheme }) {
           <span className="brand-mark">S</span><span>SoftSaas</span>
         </Link>
         <div className="nav-links">
-          {links.map((link) => <a key={link} href={`#${link.toLowerCase()}`}>{link}</a>)}
+          {links.map(([label, path]) => <Link key={label} to={path}>{label}</Link>)}
         </div>
         <div className="nav-actions">
           <button className="icon-button" onClick={toggleTheme} aria-label="Toggle theme">
             {theme === 'dark' ? <FiSun /> : <FiMoon />}
           </button>
-          <a className="button button-small" href="#contact">Hire Us <FiArrowRight /></a>
+          <Link className="button button-small" to="/contact/">Hire Us <FiArrowRight /></Link>
           <button className="menu-button" onClick={() => setOpen(true)} aria-label="Open menu"><FiMenu /></button>
         </div>
       </motion.nav>
@@ -48,7 +54,7 @@ export default function Navbar({ theme, toggleTheme }) {
           <motion.div className="mobile-menu" initial={{ opacity: 0, y: '-100%' }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: '-100%' }}>
             <button className="menu-close" onClick={() => setOpen(false)} aria-label="Close menu"><FiX /></button>
             <div className="mobile-links">
-              {links.map((link, i) => <motion.a key={link} href={`#${link.toLowerCase()}`} onClick={() => setOpen(false)} initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.05 }}>{link}<FiArrowUpRight /></motion.a>)}
+              {links.map(([label, path], i) => <motion.div key={label} initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.05 }}><Link to={path} onClick={() => setOpen(false)}>{label}<FiArrowUpRight /></Link></motion.div>)}
             </div>
           </motion.div>
         )}

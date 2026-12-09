@@ -16,7 +16,7 @@ export default function Footer() {
       </div>
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} SoftSaas. All rights reserved.</span>
-        <a href="#home">Back to top <FiArrowRight /></a>
+        <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Back to top <FiArrowRight /></Link>
       </div>
     </footer>
   );
