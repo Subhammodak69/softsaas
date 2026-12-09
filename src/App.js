@@ -33,6 +33,7 @@ function App() {
         <Route path="/projects/" element={<ProjectsPage theme={theme} toggleTheme={toggleTheme} />} />
         <Route path="/contact/" element={<ContactPage theme={theme} toggleTheme={toggleTheme} />} />
         <Route path="/project/:id" element={<ProjectDetail theme={theme} toggleTheme={toggleTheme} />} />
+        <Route path="/project/:id/" element={<ProjectDetail theme={theme} toggleTheme={toggleTheme} />} />
       </Routes>
     </BrowserRouter>
   );

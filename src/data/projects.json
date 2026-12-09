@@ -7,7 +7,10 @@
     "category": "Travel Platform",
     "status": "Live",
     "year": 2026,
-    "period": { "start": "2026-08-19", "lastUpdate": "2026-11-26" },
+    "period": {
+      "start": "2026-08-19",
+      "lastUpdate": "2026-11-26"
+    },
     "duration": "3+ months of active development",
     "role": "Full-stack product development",
     "summary": "A travel business platform with a public tour-packages website and a complete admin back-office for enquiries, quotations, bookings and finance.",
@@ -74,11 +77,32 @@
       "caseStudy": ""
     },
     "repos": [
-      { "name": "GantabyaaAdmin", "url": "https://github.com/Subhammodak69/GantabyaaAdmin", "purpose": "Admin panel (formerly CobTravelsAdmin)", "commits": 126 }
+      {
+        "name": "GantabyaaAdmin",
+        "url": "https://github.com/Subhammodak69/GantabyaaAdmin",
+        "purpose": "Admin panel (formerly CobTravelsAdmin)",
+        "commits": 126
+      }
     ],
     "featured": true,
     "accent": "#F43F5E",
-    "visual": "rose"
+    "visual": "rose",
+    "liveLinks": [
+      {
+        "label": "Visit website",
+        "url": "https://gantabyaa.com",
+        "type": "website"
+      },
+      {
+        "label": "Admin panel (login required)",
+        "url": "https://admin.gantabyaa.com",
+        "type": "admin"
+      }
+    ],
+    "cta": {
+      "label": "Visit live project",
+      "url": "https://gantabyaa.com"
+    }
   },
   {
     "id": "restro",
@@ -88,7 +112,10 @@
     "category": "Restaurant Tech",
     "status": "Live",
     "year": 2026,
-    "period": { "start": "2026-11-14", "lastUpdate": "2026-11-20" },
+    "period": {
+      "start": "2026-11-14",
+      "lastUpdate": "2026-11-20"
+    },
     "duration": "About 1 week for the first full version",
     "role": "Full-stack product development (customer app, admin panel and API)",
     "summary": "A complete restaurant ordering platform: QR table ordering, home delivery, kitchen displays and a live manager dashboard.",
@@ -128,13 +155,39 @@
     ],
     "api": {
       "style": "REST + Socket.IO",
-      "groups": ["public menu", "customer OTP auth", "table QR and sessions", "orders and delivery quote", "dummy payments and bills", "staff (floor, kitchen, delivery)", "admin (menu, tables, staff, zones, settings, dashboard)"],
-      "realtimeEvents": ["order.updated", "orderItem.updated", "serviceRequest.created", "serviceRequest.resolved", "delivery.statusChanged", "payment.updated", "menu.updated"]
+      "groups": [
+        "public menu",
+        "customer OTP auth",
+        "table QR and sessions",
+        "orders and delivery quote",
+        "dummy payments and bills",
+        "staff (floor, kitchen, delivery)",
+        "admin (menu, tables, staff, zones, settings, dashboard)"
+      ],
+      "realtimeEvents": [
+        "order.updated",
+        "orderItem.updated",
+        "serviceRequest.created",
+        "serviceRequest.resolved",
+        "delivery.statusChanged",
+        "payment.updated",
+        "menu.updated"
+      ]
     },
     "database": {
       "engine": "PostgreSQL",
       "tables": 20,
-      "notable": ["table_sessions", "orders", "order_items", "delivery_jobs", "service_requests", "payments", "bills", "points_ledger", "audit_log"]
+      "notable": [
+        "table_sessions",
+        "orders",
+        "order_items",
+        "delivery_jobs",
+        "service_requests",
+        "payments",
+        "bills",
+        "points_ledger",
+        "audit_log"
+      ]
     },
     "security": [
       "Helmet security headers",
@@ -170,13 +223,39 @@
       "caseStudy": ""
     },
     "repos": [
-      { "name": "restro", "url": "https://github.com/Subhammodak69/restro", "purpose": "Customer website and ordering app", "commits": 13 },
-      { "name": "restroadmin", "url": "https://github.com/Subhammodak69/restroadmin", "purpose": "Manager, kitchen and delivery admin panel", "commits": 13 },
-      { "name": "restroserver", "url": "https://github.com/Subhammodak69/restroserver", "purpose": "Express and PostgreSQL API with realtime events", "commits": 4 }
+      {
+        "name": "restro",
+        "url": "https://github.com/Subhammodak69/restro",
+        "purpose": "Customer website and ordering app",
+        "commits": 13
+      },
+      {
+        "name": "restroadmin",
+        "url": "https://github.com/Subhammodak69/restroadmin",
+        "purpose": "Manager, kitchen and delivery admin panel",
+        "commits": 13
+      },
+      {
+        "name": "restroserver",
+        "url": "https://github.com/Subhammodak69/restroserver",
+        "purpose": "Express and PostgreSQL API with realtime events",
+        "commits": 4
+      }
     ],
     "featured": true,
     "accent": "#F59E0B",
-    "visual": "amber"
+    "visual": "amber",
+    "liveLinks": [
+      {
+        "label": "Open live app",
+        "url": "https://restroadmin-ap4f.vercel.app",
+        "type": "app"
+      }
+    ],
+    "cta": {
+      "label": "Visit live project",
+      "url": "https://restroadmin-ap4f.vercel.app"
+    }
   },
   {
     "id": "ooms",
@@ -192,7 +271,14 @@
     "description": "OOMS is cloud practice-management software that runs a professional office from one place: recurring GST, ITR, TDS and ROC tasks, client records, staff attendance, billing, document storage and automated WhatsApp, SMS and email reminders.",
     "problem": "CA, CS and tax firms track statutory deadlines, clients, staff and fees across spreadsheets and chat apps, so due dates are missed and work is hard to monitor.",
     "solution": "A single cloud workspace that automates recurring compliance tasks, keeps every client's history in one CRM and reminds clients automatically.",
-    "targetUsers": ["Chartered Accountants", "Company Secretaries", "Tax consultants and GST practitioners", "Advocates and legal practitioners", "Cost accountants", "Corporate finance and accounting firms"],
+    "targetUsers": [
+      "Chartered Accountants",
+      "Company Secretaries",
+      "Tax consultants and GST practitioners",
+      "Advocates and legal practitioners",
+      "Cost accountants",
+      "Corporate finance and accounting firms"
+    ],
     "features": [
       "CRM with central client records, history and filing statuses",
       "Task and workflow automation for recurring GST, ITR, TDS, ROC and audit deadlines",
@@ -202,13 +288,35 @@
       "Secure document vault for client returns, digital certificates and KYC documents"
     ],
     "results": [],
-    "techStack": ["Cloud web app (single-page application)"],
+    "techStack": [
+      "Cloud web app (single-page application)"
+    ],
     "thumbnail": "/",
     "screenshots": [],
-    "links": { "live": "https://ooms.in/", "github": "", "caseStudy": "" },
+    "links": {
+      "live": "https://ooms.in/",
+      "github": "",
+      "caseStudy": ""
+    },
     "featured": true,
     "accent": "#7C3AED",
-    "visual": "violet"
+    "visual": "violet",
+    "liveLinks": [
+      {
+        "label": "Visit OOMS",
+        "url": "https://ooms.in/",
+        "type": "website"
+      },
+      {
+        "label": "Download Android app",
+        "url": "https://play.google.com/store/apps/details?id=ooms.client.com",
+        "type": "app"
+      }
+    ],
+    "cta": {
+      "label": "Visit live project",
+      "url": "https://ooms.in/"
+    }
   },
   {
     "id": "kivonex-accounts",
@@ -224,7 +332,12 @@
     "description": "Kivonex Accounts is GST accounting, billing and inventory software for Indian businesses. It is a Windows desktop application that works fully offline, with Kivonex Cloud handling account and licence services and optional secure remote access.",
     "problem": "Indian traders, manufacturers and CA firms need fast, keyboard-driven accounting that keeps working without internet and files GST returns straight from their books.",
     "solution": "A local-first desktop app where accounting, stock, banking and GST filings all come from the same books, with optional outbound-only remote access.",
-    "targetUsers": ["Traders and distributors", "Manufacturers", "CAs and tax practitioners handling many client companies", "Multi-GSTIN business groups"],
+    "targetUsers": [
+      "Traders and distributors",
+      "Manufacturers",
+      "CAs and tax practitioners handling many client companies",
+      "Multi-GSTIN business groups"
+    ],
     "features": [
       "Accounting and vouchers: all voucher types, keyboard-driven entry, configurable numbering",
       "Inventory and manufacturing: stock by location and batch, schemes, valuation methods, bills of materials and manufacturing journal",
@@ -244,13 +357,36 @@
       "5 user roles with granular access",
       "0 ports opened for remote access"
     ],
-    "techStack": ["Windows desktop application", "Kivonex Cloud (licence and remote access)"],
+    "techStack": [
+      "Windows desktop application",
+      "Kivonex Cloud (licence and remote access)"
+    ],
     "thumbnail": "/",
     "screenshots": [],
-    "links": { "live": "https://kivonex.in/", "github": "", "caseStudy": "" },
+    "links": {
+      "live": "https://kivonex.in/",
+      "github": "",
+      "caseStudy": ""
+    },
     "featured": true,
     "accent": "#06B6D4",
-    "visual": "cyan"
+    "visual": "cyan",
+    "liveLinks": [
+      {
+        "label": "Visit Kivonex",
+        "url": "https://kivonex.in/",
+        "type": "website"
+      },
+      {
+        "label": "Download Android app",
+        "url": "https://play.google.com/store/apps/details?id=in.kivonex.app",
+        "type": "app"
+      }
+    ],
+    "cta": {
+      "label": "Visit live project",
+      "url": "https://kivonex.in/"
+    }
   },
   {
     "id": "onechatting",
@@ -270,14 +406,37 @@
       "WhatsApp Business API platform for business messaging"
     ],
     "results": [],
-    "techStack": ["Single-page web app", "WhatsApp Business API"],
+    "techStack": [
+      "Single-page web app",
+      "WhatsApp Business API"
+    ],
     "thumbnail": "/",
     "screenshots": [],
-    "links": { "live": "https://onechatting.com/", "github": "", "caseStudy": "" },
+    "links": {
+      "live": "https://onechatting.com/",
+      "github": "",
+      "caseStudy": ""
+    },
     "featured": false,
     "accent": "#10B981",
     "visual": "emerald",
-    "needsMoreDetail": true
+    "needsMoreDetail": true,
+    "liveLinks": [
+      {
+        "label": "Visit OneChatting",
+        "url": "https://onechatting.com/",
+        "type": "website"
+      },
+      {
+        "label": "Download Android app",
+        "url": "https://play.google.com/store/apps/details?id=com.onechatting.app",
+        "type": "app"
+      }
+    ],
+    "cta": {
+      "label": "Visit live project",
+      "url": "https://onechatting.com/"
+    }
   },
   {
     "id": "oneattendance",
@@ -300,14 +459,31 @@
       "Workforce management"
     ],
     "results": [],
-    "techStack": ["Single-page web app"],
+    "techStack": [
+      "Single-page web app"
+    ],
     "thumbnail": "/",
     "screenshots": [],
-    "links": { "live": "https://oneattendance.in/", "github": "", "caseStudy": "" },
+    "links": {
+      "live": "https://oneattendance.in/",
+      "github": "",
+      "caseStudy": ""
+    },
     "featured": false,
     "accent": "#028BFD",
     "visual": "blue",
-    "needsMoreDetail": true
+    "needsMoreDetail": true,
+    "liveLinks": [
+      {
+        "label": "Visit OneAttendance",
+        "url": "https://oneattendance.in/",
+        "type": "website"
+      }
+    ],
+    "cta": {
+      "label": "Visit live project",
+      "url": "https://oneattendance.in/"
+    }
   },
   {
     "id": "finfiler",
@@ -330,13 +506,35 @@
       "Compliance services"
     ],
     "results": [],
-    "techStack": ["Single-page web app"],
+    "techStack": [
+      "Single-page web app"
+    ],
     "thumbnail": "/",
     "screenshots": [],
-    "links": { "live": "https://finfiler.com/", "github": "", "caseStudy": "" },
+    "links": {
+      "live": "https://finfiler.com/",
+      "github": "",
+      "caseStudy": ""
+    },
     "featured": false,
     "accent": "#3B82F6",
     "visual": "blue",
-    "needsMoreDetail": true
+    "needsMoreDetail": true,
+    "liveLinks": [
+      {
+        "label": "Visit FinFiler",
+        "url": "https://finfiler.com/",
+        "type": "website"
+      },
+      {
+        "label": "Download Android app",
+        "url": "https://play.google.com/store/apps/details?id=com.finfiler.client",
+        "type": "app"
+      }
+    ],
+    "cta": {
+      "label": "Visit live project",
+      "url": "https://finfiler.com/"
+    }
   }
 ]

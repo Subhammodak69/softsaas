@@ -50,9 +50,34 @@ export function ProjectVisual({ project }) {
 
 export function Projects() {
   const [filter, setFilter] = useState('All');
-  const filters = ['All', 'Web', 'Mobile', 'E-commerce', 'Brand'];
-  const shown = useMemo(() => filter === 'All' ? projects : projects.filter((p) => p.category.includes(filter) || (filter === 'Web' && p.category === 'Web App')), [filter]);
-  return <section className="section projects-section" id="projects"><SectionTitle eyebrow="Selected work" title={<>Projects we're <span className="gradient-text">proud of.</span></>} /><div className="filter-row">{filters.map((item) => <button className={filter === item ? 'active' : ''} key={item} onClick={() => setFilter(item)}>{item}</button>)}</div><motion.div className="projects-grid" layout><AnimatePresence mode="popLayout">{shown.map((project) => <motion.article layout initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .96 }} className="project-card" key={project.id}><Link to={`/project/${project.id}`} className="project-image"><ProjectVisual project={project} /><div className="project-overlay"><span>View case study <FiArrowRight /></span></div></Link><div className="project-meta"><div><span>{project.category} · {project.year}</span><h3>{project.title}</h3></div>{project.links.live && <a href={project.links.live} target="_blank" rel="noreferrer" aria-label={`Visit ${project.title}`}><FiExternalLink /></a>}</div><div className="tech-row">{project.techStack.slice(0, 3).map((tech) => <span key={tech}>{tech}</span>)}</div></motion.article>)}</AnimatePresence></motion.div></section>;
+  const filters = ['All', ...new Set(projects.map((project) => project.category))];
+  const shown = useMemo(() => filter === 'All' ? projects : projects.filter((project) => project.category === filter), [filter]);
+  return (
+    <section className="section projects-section" id="projects">
+      <SectionTitle eyebrow="Selected work" title={<>Projects we're <span className="gradient-text">proud of.</span></>} />
+      <div className="filter-row">{filters.map((item) => <button className={filter === item ? 'active' : ''} key={item} onClick={() => setFilter(item)}>{item}</button>)}</div>
+      <motion.div className="projects-grid" layout>
+        <AnimatePresence mode="popLayout">
+          {shown.map((project) => {
+            const appLink = project.liveLinks?.find((link) => link.type === 'app');
+            return (
+              <motion.article layout initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .96 }} className="project-card" key={project.id}>
+                <Link to={`/project/${project.id}/`} className="project-image"><ProjectVisual project={project} /><div className="project-overlay"><span>View case study <FiArrowRight /></span></div></Link>
+                <div className="project-meta">
+                  <div><span>{project.category}{project.year ? ` · ${project.year}` : ''}{project.status ? ` · ${project.status}` : ''}</span><h3>{project.title}</h3></div>
+                  <div className="project-actions">
+                    {appLink && <a href={appLink.url} target="_blank" rel="noreferrer" aria-label={`Download ${project.title} app`} title="Google Play"><FiSmartphone /></a>}
+                    {project.links.live && <a href={project.links.live} target="_blank" rel="noreferrer" aria-label={`Visit ${project.title}`}><FiExternalLink /></a>}
+                  </div>
+                </div>
+                <div className="tech-row">{project.techStack.slice(0, 3).map((tech) => <span key={tech}>{tech}</span>)}</div>
+              </motion.article>
+            );
+          })}
+        </AnimatePresence>
+      </motion.div>
+    </section>
+  );
 }
 
 export function Process() {
