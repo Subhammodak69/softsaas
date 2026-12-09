@@ -4,6 +4,8 @@
 // learn more: https://github.com/testing-library/jest-dom
 import '@testing-library/jest-dom';
 
+window.scrollTo = () => {};
+
 window.matchMedia = window.matchMedia || function matchMedia(query) {
   return {
     matches: false,

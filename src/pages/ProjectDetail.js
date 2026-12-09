@@ -11,7 +11,9 @@ export default function ProjectDetail({ theme, toggleTheme }) {
   const location = useLocation();
   const index = projects.findIndex((project) => project.id === id);
   const project = projects[index];
-  useEffect(() => window.scrollTo(0, 0), [location.pathname]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location.pathname]);
   if (!project) return <div className="not-found"><h1>Project not found</h1><Link className="button" to="/">Back home</Link></div>;
   const previous = projects[(index - 1 + projects.length) % projects.length];
   const next = projects[(index + 1) % projects.length];
