@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiArrowRight, FiArrowUpRight, FiCode, FiPenTool, FiSmartphone, FiShoppingBag, FiLayers, FiLifeBuoy, FiCheck, FiMail, FiMapPin, FiPhone, FiExternalLink } from 'react-icons/fi';
+import { FiArrowRight, FiArrowUpRight, FiCode, FiPenTool, FiSmartphone, FiShoppingBag, FiLayers, FiLifeBuoy, FiMail, FiMapPin, FiPhone, FiExternalLink } from 'react-icons/fi';
 import site from '../../data/site.json';
 import projects from '../../data/projects.json';
 import services from '../../data/services.json';
