@@ -804,9 +804,39 @@
     "browserUrl": "https://finfiler.com/",
     "screenshots": [
       {
-        "src": "/data/finfiler/screenshots/image1.svg",
-        "alt": "FinFiler demo screenshot placeholder",
-        "device": "Demo placeholder"
+        "src": "/data/finfiler/screenshots/01-services.png",
+        "alt": "FinFiler services catalog",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/finfiler/screenshots/02-school-audit.png",
+        "alt": "FinFiler school audit service details",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/finfiler/screenshots/03-tax-guide.png",
+        "alt": "FinFiler income tax return filing guide",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/finfiler/screenshots/mobile-dashboard.png",
+        "alt": "FinFiler mobile app home dashboard",
+        "device": "Android"
+      },
+      {
+        "src": "/data/finfiler/screenshots/mobile-services.png",
+        "alt": "FinFiler mobile app services catalog",
+        "device": "Android"
+      },
+      {
+        "src": "/data/finfiler/screenshots/mobile-service-details.png",
+        "alt": "FinFiler mobile app service details and pricing",
+        "device": "Android"
+      },
+      {
+        "src": "/data/finfiler/screenshots/mobile-account.png",
+        "alt": "FinFiler mobile app account and settings",
+        "device": "Android"
       }
     ],
     "links": {
