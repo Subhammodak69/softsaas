@@ -1,7 +1,7 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { FiArrowRight, FiArrowUpRight, FiMenu, FiX, FiSun, FiMoon } from 'react-icons/fi';
+import { FiArrowRight, FiArrowUpRight, FiMenu, FiSun, FiMoon } from 'react-icons/fi';
 
 function useScrollEffects() {
   const [hidden, setHidden] = useState(false);
@@ -23,7 +23,19 @@ function useScrollEffects() {
 
 export default function Navbar({ theme, toggleTheme }) {
   const [open, setOpen] = useState(false);
+  const navbarRef = useRef(null);
+  const menuRef = useRef(null);
   const { hidden, progress } = useScrollEffects();
+  useEffect(() => {
+    if (!open) return undefined;
+    const closeOnOutsideClick = (event) => {
+      if (!navbarRef.current?.contains(event.target) && !menuRef.current?.contains(event.target)) {
+        setOpen(false);
+      }
+    };
+    document.addEventListener('pointerdown', closeOnOutsideClick);
+    return () => document.removeEventListener('pointerdown', closeOnOutsideClick);
+  }, [open]);
   const links = [
     ['Home', '/'],
     ['Services', '/services/'],
@@ -34,7 +46,7 @@ export default function Navbar({ theme, toggleTheme }) {
   return (
     <>
       <div className="scroll-progress" style={{ width: `${progress}%` }} />
-      <motion.nav className={`navbar ${hidden ? 'nav-hidden' : ''}`} initial={{ y: -80 }} animate={{ y: 0 }}>
+      <motion.nav ref={navbarRef} className={`navbar ${hidden ? 'nav-hidden' : ''}`} initial={{ y: -80 }} animate={{ y: 0 }}>
         <Link className="brand" to="/" onClick={() => setOpen(false)}>
           <span className="brand-mark">S</span><span>SoftSaas</span>
         </Link>
@@ -46,13 +58,12 @@ export default function Navbar({ theme, toggleTheme }) {
             {theme === 'dark' ? <FiSun /> : <FiMoon />}
           </button>
           <Link className="button button-small" to="/contact/">Hire Us <FiArrowRight /></Link>
-          <button className="menu-button" onClick={() => setOpen(true)} aria-label="Open menu"><FiMenu /></button>
+          <button className="menu-button" onClick={() => setOpen((isOpen) => !isOpen)} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="mobile-navigation"><FiMenu /></button>
         </div>
       </motion.nav>
       <AnimatePresence>
         {open && (
-          <motion.div className="mobile-menu" initial={{ opacity: 0, y: '-100%' }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: '-100%' }}>
-            <button className="menu-close" onClick={() => setOpen(false)} aria-label="Close menu"><FiX /></button>
+          <motion.div ref={menuRef} id="mobile-navigation" className="mobile-menu" initial={{ opacity: 0, y: '-100%' }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: '-100%' }}>
             <div className="mobile-links">
               {links.map(([label, path], i) => <motion.div key={label} initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.05 }}><Link to={path} onClick={() => setOpen(false)}>{label}<FiArrowUpRight /></Link></motion.div>)}
             </div>
