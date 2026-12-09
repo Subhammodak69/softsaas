@@ -87,8 +87,13 @@ export default function ProjectDetail({ theme, toggleTheme }) {
                       const alt = screenshot.alt || `${project.title} mobile screenshot ${screenshotIndex + 1}`;
                       return (
                         <figure key={src}>
-                          <img src={src} alt={alt} loading="lazy" />
-                          {screenshot.device && <figcaption>{screenshot.device}</figcaption>}
+                          <div className="mobile-device-frame">
+                            <span className="mobile-device-earpiece" aria-hidden="true" />
+                            <span className="mobile-device-camera" aria-hidden="true" />
+                            <div className="mobile-device-screen">
+                              <img src={src} alt={alt} loading="lazy" />
+                            </div>
+                          </div>
                         </figure>
                       );
                     })}
