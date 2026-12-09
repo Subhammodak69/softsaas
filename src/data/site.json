@@ -29,9 +29,16 @@
     }
   ],
   "social": {
-    "github": "https://github.com/",
-    "linkedin": "https://linkedin.com/",
-    "instagram": "https://instagram.com/"
+    "githubProfiles": [
+      {
+        "name": "Partha Pratim Sutradhar",
+        "url": "https://github.com/parthapratimsutradhar"
+      },
+      {
+        "name": "Subham Modak",
+        "url": "https://github.com/Subhammodak69"
+      }
+    ]
   },
   "stats": [
     { "value": 24, "suffix": "+", "label": "Projects delivered" },

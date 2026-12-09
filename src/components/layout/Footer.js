@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import { FiArrowRight, FiGithub, FiLinkedin, FiInstagram, FiMapPin } from 'react-icons/fi';
+import { FiArrowRight, FiGithub, FiMapPin } from 'react-icons/fi';
+import { FaWhatsapp } from 'react-icons/fa';
 import site from '../../data/site.json';
 
 export default function Footer() {
@@ -9,9 +10,24 @@ export default function Footer() {
         <Link className="brand" to="/"><span className="brand-mark">S</span><span>SoftSaas</span></Link>
         <p>Independent digital team crafting useful, beautiful products.<span className="footer-address"><FiMapPin /> {site.address.locality}, {site.address.city} {site.address.postalCode}</span></p>
         <div className="socials">
-          <a href={site.social.github} aria-label="GitHub"><FiGithub /></a>
-          <a href={site.social.linkedin} aria-label="LinkedIn"><FiLinkedin /></a>
-          <a href={site.social.instagram} aria-label="Instagram"><FiInstagram /></a>
+          {site.social.githubProfiles.map((profile) => {
+            const member = site.team.find((teamMember) => teamMember.name === profile.name);
+            const whatsappUrl = member
+              ? `https://wa.me/${member.phone.replace(/\D/g, '')}?text=${encodeURIComponent(`Hi ${profile.name}, I found your profile on the SoftSaas website and would like to discuss a project.`)}`
+              : null;
+            return (
+              <div className="social-profile" key={profile.url}>
+                <a href={profile.url} aria-label={`${profile.name} on GitHub`} title={`${profile.name} on GitHub`} target="_blank" rel="noreferrer">
+                  <FiGithub />
+                </a>
+                {whatsappUrl && (
+                  <a className="whatsapp-link" href={whatsappUrl} aria-label={`Message ${profile.name} on WhatsApp`} title={`WhatsApp ${profile.name}`} target="_blank" rel="noreferrer">
+                    <FaWhatsapp />
+                  </a>
+                )}
+              </div>
+            );
+          })}
         </div>
       </div>
       <div className="footer-bottom">
