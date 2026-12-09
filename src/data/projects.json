@@ -221,12 +221,32 @@
       "Vercel",
       "GitHub Actions"
     ],
-    "thumbnail": "/data/restro/banner/banner.svg",
+    "thumbnail": "/data/restro/banner/restro-dashboard.png",
     "screenshots": [
       {
-        "src": "/data/restro/screenshots/image1.svg",
-        "alt": "Restro demo screenshot placeholder",
-        "device": "Demo placeholder"
+        "src": "/data/restro/screenshots/01-home-dashboard.png",
+        "alt": "Restro restaurant landing page",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/restro/screenshots/02-menu.png",
+        "alt": "Restro food menu and dish categories",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/restro/screenshots/03-menu-item-details.png",
+        "alt": "Restro menu item details and ordering options",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/restro/screenshots/04-order-history.png",
+        "alt": "Restro customer order history",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/restro/screenshots/05-cart.png",
+        "alt": "Restro cart and checkout",
+        "device": "Web App"
       }
     ],
     "links": {
@@ -259,9 +279,9 @@
     "visual": "amber",
     "liveLinks": [
       {
-        "label": "Open live app",
+        "label": "Open live web app",
         "url": "https://restroadmin-ap4f.vercel.app",
-        "type": "app"
+        "type": "website"
       }
     ],
     "cta": {
