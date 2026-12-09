@@ -222,6 +222,7 @@
       "GitHub Actions"
     ],
     "thumbnail": "/data/restro/banner/restro-dashboard.png",
+    "browserUrl": "https://restroadmin-ap4f.vercel.app/",
     "screenshots": [
       {
         "src": "/data/restro/screenshots/01-home-dashboard.png",
@@ -324,6 +325,7 @@
       "Cloud web app (single-page application)"
     ],
     "thumbnail": "/data/ooms/banner/ooms-dashboard.png",
+    "browserUrl": "https://ooms.in/",
     "screenshots": [
       {
         "src": "/data/ooms/screenshots/01-finance.png",

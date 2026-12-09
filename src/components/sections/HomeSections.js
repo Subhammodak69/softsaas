@@ -44,7 +44,28 @@ export function Services() {
   return <section className="section" id="services"><SectionTitle eyebrow="What we do" title={<>Everything you need to <span className="gradient-text">stand out.</span></>} text="From first sketch to final launch, we bring strategy, design and technology together." /><div className="services-grid">{services.map((service, i) => { const Icon = serviceIcons[service.icon]; return <motion.article className="service-card" key={service.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.05 }}><div className="service-icon"><Icon /></div><h3>{service.title}</h3><p>{service.description}</p><FiArrowUpRight className="card-arrow" /></motion.article>; })}</div></section>;
 }
 
-export function ProjectVisual({ project }) {
+export function ProjectVisual({ project, laptopFrame = false }) {
+  if (laptopFrame && project.browserUrl && project.thumbnail && project.thumbnail !== '/') {
+    return (
+      <div className={`project-visual ${project.visual}`}>
+        <div className="project-laptop" aria-label={`${project.title} displayed in a laptop browser`}>
+          <div className="laptop-screen-frame">
+            <span className="laptop-camera" />
+            <div className="laptop-browser">
+              <div className="laptop-toolbar">
+                <span className="laptop-controls"><i /><i /><i /></span>
+                <span className="laptop-address">{project.browserUrl}</span>
+              </div>
+              <div className="laptop-display">
+                <img src={project.thumbnail} alt={`${project.title} website`} />
+              </div>
+            </div>
+          </div>
+          <div className="laptop-base" />
+        </div>
+      </div>
+    );
+  }
   return (
     <div className={`project-visual ${project.visual}`}>
       {project.thumbnail && project.thumbnail !== '/'
@@ -68,7 +89,7 @@ export function Projects() {
             const appLink = project.liveLinks?.find((link) => link.type === 'app');
             return (
               <motion.article layout initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .96 }} className="project-card" key={project.id}>
-                <Link to={`/project/${project.id}/`} className="project-image"><ProjectVisual project={project} /><div className="project-overlay"><span>View case study <FiArrowRight /></span></div></Link>
+                <Link to={`/project/${project.id}/`} className="project-image"><ProjectVisual project={project} laptopFrame /><div className="project-overlay"><span>View case study <FiArrowRight /></span></div></Link>
                 <div className="project-meta">
                   <div><span>{project.category}{project.year ? ` · ${project.year}` : ''}{project.status ? ` · ${project.status}` : ''}</span><h3>{project.title}</h3></div>
                   <div className="project-actions">

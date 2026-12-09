@@ -155,3 +155,17 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
 @media(max-width:1023px){.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.estimator-layout{grid-template-columns:1fr}.estimate-summary{position:static}.pricing-terms{gap:24px}}
 @media(max-width:639px){.pricing-page{padding-bottom:45px}.pricing-intro{width:calc(100% - 32px);padding:130px 0 55px}.pricing-intro h1{font-size:44px;letter-spacing:-2.5px}.pricing-intro>p{font-size:15px}.pricing-intro-points{justify-content:flex-start}.pricing-content-section,.pricing-terms{width:calc(100% - 32px);padding:28px 0 50px}.pricing-section-heading{display:block}.pricing-section-heading h2,.pricing-terms h2{font-size:34px}.pricing-section-heading>p{margin-top:14px}.package-grid,.maintenance-grid{grid-template-columns:1fr}.package-card{padding:22px}.package-card>p{min-height:0}.estimator-section{padding:45px 16px}.price-choice-grid{grid-template-columns:1fr}.price-group>summary{padding:15px}.price-choice{padding:11px}.pricing-terms{grid-template-columns:1fr;gap:14px}.terms-card{padding:22px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+.project-laptop{display:flex;width:90%;flex-direction:column;align-items:center;filter:drop-shadow(0 18px 22px rgba(0,0,0,.4))}
+.laptop-screen-frame{position:relative;width:100%;padding:13px 8px 8px;border:1px solid #555960;border-radius:14px 14px 5px 5px;background:linear-gradient(145deg,#292c32,#08090b 40%);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.laptop-camera{position:absolute;top:5px;left:50%;width:3px;height:3px;border-radius:50%;background:#68707b;transform:translateX(-50%)}
+.laptop-browser{overflow:hidden;border-radius:4px;background:#fff}
+.laptop-toolbar{display:flex;height:24px;align-items:center;gap:8px;padding:0 8px;background:#e8e9ed;border-bottom:1px solid #d3d5da}
+.laptop-controls{display:flex;flex:none;gap:4px}
+.laptop-controls i{width:6px;height:6px;border-radius:50%;background:#fa6259}
+.laptop-controls i:nth-child(2){background:#f5bd4f}
+.laptop-controls i:nth-child(3){background:#45c65a}
+.laptop-address{display:block;min-width:0;flex:1;overflow:hidden;padding:3px 8px;border:1px solid #d6d8dd;border-radius:5px;background:#f8f9fb;color:#545862;font:9px/1.2 Arial,sans-serif;text-overflow:ellipsis;white-space:nowrap}
+.laptop-display{width:100%;aspect-ratio:16/9;overflow:hidden;background:#fff}
+.laptop-display img{display:block;width:100%;height:100%;object-fit:contain}
+.laptop-base{position:relative;width:108%;height:11px;border:1px solid #9a9da4;border-top:0;border-radius:0 0 50% 50% / 0 0 100% 100%;background:linear-gradient(180deg,#c7c9ce 0%,#777b83 45%,#35383e 100%)}
+.laptop-base:after{position:absolute;top:0;left:42%;width:16%;height:3px;border-radius:0 0 5px 5px;background:linear-gradient(180deg,#858992,#b9bbc0);content:""}
