@@ -21,6 +21,7 @@ export default function ProjectDetail({ theme, toggleTheme }) {
   const periodLabel = project.period?.start
     ? `${project.period.start}${project.period.lastUpdate ? ` — Updated ${project.period.lastUpdate}` : ''}`
     : null;
+  const screenshots = project.screenshots || [];
   return (
     <>
       <Navbar theme={theme} toggleTheme={toggleTheme} />
@@ -36,6 +37,25 @@ export default function ProjectDetail({ theme, toggleTheme }) {
           </div>
         </section>
         <section className="detail-showcase"><ProjectVisual project={project} /></section>
+        <section className="detail-gallery">
+          <div className="detail-gallery-heading"><span>Screenshots</span><h2>Inside the project.</h2></div>
+          {screenshots.length > 0 ? (
+            <div className="detail-gallery-grid">
+              {screenshots.map((screenshot, screenshotIndex) => {
+                const src = typeof screenshot === 'string' ? screenshot : screenshot.src;
+                const alt = typeof screenshot === 'string' ? `${project.title} screenshot ${screenshotIndex + 1}` : screenshot.alt;
+                return (
+                  <figure key={src}>
+                    <img src={src} alt={alt || `${project.title} screenshot ${screenshotIndex + 1}`} loading="lazy" />
+                    {typeof screenshot !== 'string' && screenshot.device && <figcaption>{screenshot.device}</figcaption>}
+                  </figure>
+                );
+              })}
+            </div>
+          ) : (
+            <p className="gallery-empty">Project screenshots haven’t been added yet. Add image paths to this project’s <code>screenshots</code> array in <code>src/data/projects.json</code>; store the files under <code>public/data/projects/{project.id}/screenshots/</code>.</p>
+          )}
+        </section>
         <section className="detail-overview">
           <div><span>Overview</span><h2>{project.description}</h2></div>
           <dl>

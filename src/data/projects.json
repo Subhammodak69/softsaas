@@ -68,8 +68,14 @@
       "VPS deployment"
     ],
     "architecture": "React single-page admin app talking to a versioned REST API (/api/v1) with a Socket.IO realtime connection. A GitHub Actions workflow connects to a VPS over SSH, pulls the latest main branch, runs npm ci and builds the app on every push.",
-    "thumbnail": "/",
-    "screenshots": [],
+    "thumbnail": "/data/gantabyaa/banner/banner.svg",
+    "screenshots": [
+      {
+        "src": "/data/gantabyaa/screenshots/image1.svg",
+        "alt": "Gantabyaa demo screenshot placeholder",
+        "device": "Demo placeholder"
+      }
+    ],
     "links": {
       "live": "https://gantabyaa.com",
       "admin": "https://admin.gantabyaa.com",
@@ -215,8 +221,14 @@
       "Vercel",
       "GitHub Actions"
     ],
-    "thumbnail": "/",
-    "screenshots": [],
+    "thumbnail": "/data/restro/banner/banner.svg",
+    "screenshots": [
+      {
+        "src": "/data/restro/screenshots/image1.svg",
+        "alt": "Restro demo screenshot placeholder",
+        "device": "Demo placeholder"
+      }
+    ],
     "links": {
       "live": "https://restroadmin-ap4f.vercel.app",
       "github": "https://github.com/Subhammodak69/restro",
@@ -291,8 +303,14 @@
     "techStack": [
       "Cloud web app (single-page application)"
     ],
-    "thumbnail": "/",
-    "screenshots": [],
+    "thumbnail": "/data/ooms/banner/banner.svg",
+    "screenshots": [
+      {
+        "src": "/data/ooms/screenshots/image1.svg",
+        "alt": "OOMS demo screenshot placeholder",
+        "device": "Demo placeholder"
+      }
+    ],
     "links": {
       "live": "https://ooms.in/",
       "github": "",
@@ -361,8 +379,14 @@
       "Windows desktop application",
       "Kivonex Cloud (licence and remote access)"
     ],
-    "thumbnail": "/",
-    "screenshots": [],
+    "thumbnail": "/data/kivonex-accounts/banner/banner.svg",
+    "screenshots": [
+      {
+        "src": "/data/kivonex-accounts/screenshots/image1.svg",
+        "alt": "Kivonex Accounts demo screenshot placeholder",
+        "device": "Demo placeholder"
+      }
+    ],
     "links": {
       "live": "https://kivonex.in/",
       "github": "",
@@ -410,8 +434,14 @@
       "Single-page web app",
       "WhatsApp Business API"
     ],
-    "thumbnail": "/",
-    "screenshots": [],
+    "thumbnail": "/data/onechatting/banner/banner.svg",
+    "screenshots": [
+      {
+        "src": "/data/onechatting/screenshots/image1.svg",
+        "alt": "OneChatting demo screenshot placeholder",
+        "device": "Demo placeholder"
+      }
+    ],
     "links": {
       "live": "https://onechatting.com/",
       "github": "",
@@ -462,8 +492,14 @@
     "techStack": [
       "Single-page web app"
     ],
-    "thumbnail": "/",
-    "screenshots": [],
+    "thumbnail": "/data/oneattendance/banner/banner.svg",
+    "screenshots": [
+      {
+        "src": "/data/oneattendance/screenshots/image1.svg",
+        "alt": "OneAttendance demo screenshot placeholder",
+        "device": "Demo placeholder"
+      }
+    ],
     "links": {
       "live": "https://oneattendance.in/",
       "github": "",
@@ -509,8 +545,14 @@
     "techStack": [
       "Single-page web app"
     ],
-    "thumbnail": "/",
-    "screenshots": [],
+    "thumbnail": "/data/finfiler/banner/banner.svg",
+    "screenshots": [
+      {
+        "src": "/data/finfiler/screenshots/image1.svg",
+        "alt": "FinFiler demo screenshot placeholder",
+        "device": "Demo placeholder"
+      }
+    ],
     "links": {
       "live": "https://finfiler.com/",
       "github": "",

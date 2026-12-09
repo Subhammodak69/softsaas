@@ -45,7 +45,13 @@ export function Services() {
 }
 
 export function ProjectVisual({ project }) {
-  return <div className={`project-visual ${project.visual}`}><div className="mock-browser"><div className="mock-dots"><i /><i /><i /></div><div className="mock-screen"><div className="mock-nav" /><div className="mock-content"><span /><div><i /><i /><i /></div></div></div></div></div>;
+  return (
+    <div className={`project-visual ${project.visual}`}>
+      {project.thumbnail && project.thumbnail !== '/'
+        ? <img src={project.thumbnail} alt={`${project.title} project banner`} />
+        : <div className="mock-browser"><div className="mock-dots"><i /><i /><i /></div><div className="mock-screen"><div className="mock-nav" /><div className="mock-content"><span /><div><i /><i /><i /></div></div></div></div>}
+    </div>
+  );
 }
 
 export function Projects() {

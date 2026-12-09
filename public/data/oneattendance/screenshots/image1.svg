@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#f3f4f8"/>
+  <rect x="40" y="35" width="1120" height="630" rx="24" fill="#fff" stroke="#dfe2ea"/>
+  <rect x="40" y="35" width="1120" height="70" rx="24" fill="#184866"/>
+  <circle cx="78" cy="70" r="7" fill="#ff6871"/><circle cx="102" cy="70" r="7" fill="#ffc65c"/><circle cx="126" cy="70" r="7" fill="#55d699"/>
+  <text x="170" y="78" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700">ONEATTENDANCE</text>
+  <rect x="80" y="140" width="240" height="480" rx="16" fill="#e9f1f5"/>
+  <rect x="350" y="140" width="770" height="110" rx="16" fill="#e5f0f5"/>
+  <rect x="350" y="275" width="370" height="150" rx="16" fill="#f0f5f8"/>
+  <rect x="740" y="275" width="380" height="150" rx="16" fill="#f0f5f8"/>
+  <rect x="350" y="450" width="770" height="170" rx="16" fill="#f9fbfc"/>
+  <text x="385" y="198" fill="#1b3444" font-family="Arial,sans-serif" font-size="28" font-weight="700">DEMO SCREENSHOT PLACEHOLDER</text>
+  <text x="385" y="230" fill="#687a85" font-family="Arial,sans-serif" font-size="17">Replace this file with an actual OneAttendance screenshot.</text>
+</svg>
