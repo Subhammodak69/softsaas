@@ -1,0 +1,19 @@
+{
+  "brand": "SoftSaas",
+  "tagline": "Digital products for ambitious teams",
+  "heroText": "We design and build websites, apps and digital brands that turn ideas into growth.",
+  "about": "SoftSaas is an independent team of designers and developers helping businesses launch faster, look sharper and scale with confidence.",
+  "email": "hello@softsaas.dev",
+  "phone": "+91 98765 43210",
+  "whatsapp": "919876543210",
+  "social": {
+    "github": "https://github.com/",
+    "linkedin": "https://linkedin.com/",
+    "instagram": "https://instagram.com/"
+  },
+  "stats": [
+    { "value": 24, "suffix": "+", "label": "Projects delivered" },
+    { "value": 18, "suffix": "+", "label": "Happy clients" },
+    { "value": 12, "suffix": "+", "label": "Technologies" }
+  ]
+}

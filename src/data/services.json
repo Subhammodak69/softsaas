@@ -1,0 +1,8 @@
+[
+  { "icon": "code", "title": "Web Development", "description": "Fast, scalable websites and web apps built with modern technology." },
+  { "icon": "design", "title": "UI/UX Design", "description": "Intuitive digital experiences shaped around real user needs." },
+  { "icon": "mobile", "title": "Mobile Apps", "description": "Polished cross-platform apps with smooth, native-feeling interactions." },
+  { "icon": "cart", "title": "E-commerce", "description": "Conversion-ready stores that make discovery and checkout effortless." },
+  { "icon": "brand", "title": "Brand Identity", "description": "Distinct visual systems that give your business a memorable voice." },
+  { "icon": "support", "title": "Care & Growth", "description": "Reliable maintenance, optimization and ongoing product support." }
+]
