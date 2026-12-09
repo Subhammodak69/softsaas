@@ -4,8 +4,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { FiArrowRight, FiArrowUpRight, FiCode, FiPenTool, FiSmartphone, FiShoppingBag, FiLayers, FiLifeBuoy, FiCheck, FiMail, FiMapPin, FiPhone, FiExternalLink } from 'react-icons/fi';
 import site from '../../data/site.json';
 import projects from '../../data/projects.json';
-import pricing from '../../data/pricing.json';
 import services from '../../data/services.json';
+import PricingSection from './PricingSection';
 
 const serviceIcons = { code: FiCode, design: FiPenTool, mobile: FiSmartphone, cart: FiShoppingBag, brand: FiLayers, support: FiLifeBuoy };
 
@@ -86,7 +86,7 @@ export function Process() {
 }
 
 export function Pricing() {
-  return <section className="section" id="pricing"><SectionTitle eyebrow="Simple pricing" title={<>Choose a plan that <span className="gradient-text">fits.</span></>} text="Clear starting points, with custom quotes whenever your idea needs something unique." /><div className="pricing-grid">{pricing.map((tier) => <article className={`pricing-card ${tier.popular ? 'popular' : ''}`} key={tier.id}>{tier.popular && <div className="popular-label">Most popular</div>}<h3>{tier.name}</h3><p className="tier-tagline">{tier.tagline}</p><div className="tier-price">{tier.currency && <small>{tier.currency}</small>}<strong>{tier.price}</strong></div><span className="billing">{tier.billing}</span><div className="tier-divider" /><ul>{tier.features.map((feature) => <li key={feature}><FiCheck /> {feature}</li>)}</ul><Link className={`button ${tier.popular ? '' : 'button-secondary'}`} to="/contact/">{tier.cta} <FiArrowRight /></Link></article>)}</div><p className="quote-note">Need something else? <Link to="/contact/">Request a custom quote</Link></p></section>;
+  return <PricingSection />;
 }
 
 export function Contact() {

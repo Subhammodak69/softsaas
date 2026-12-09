@@ -1,38 +1,999 @@
-[
-  {
-    "id": "starter",
-    "name": "Starter",
-    "tagline": "For small businesses & landing pages",
-    "price": "9,999",
+
+{
+  "catalog": {
+    "id": "freelance-software-development",
+    "name": "Software Development Services",
+    "version": "1.0.0",
     "currency": "INR",
-    "billing": "one-time",
-    "popular": false,
-    "features": ["1-3 page website", "Responsive design", "Contact form", "Basic SEO", "7 days support"],
-    "cta": "Get Started",
-    "gradient": ["#06B6D4", "#3B82F6"]
+    "currency_symbol": "₹",
+    "locale": "en-IN",
+    "pricing_model": "hybrid",
+    "description": "Custom web applications, mobile applications, business software, SaaS products and integrations.",
+    "price_disclaimer": "All prices are indicative starting prices. Final quotations depend on requirements, complexity, integrations, design, testing and delivery scope.",
+    "taxes_included": false,
+    "tax_description": "Applicable GST and other taxes are calculated separately.",
+    "estimation_validity_days": 15,
+    "minimum_project_price": 5000,
+    "pricing_precision": 100,
+    "business_profile": {
+      "business_name": "Your Development Studio",
+      "developer_type": "Full-Stack Software Developer",
+      "services": [
+        "Web Development",
+        "Mobile Application Development",
+        "Backend Development",
+        "Business Software",
+        "SaaS Development",
+        "API Integration",
+        "Software Maintenance"
+      ],
+      "portfolio": [
+        {
+          "id": "gantabyaa",
+          "name": "Gantabyaa",
+          "category": "travel",
+          "website": "https://gantabyaa.com",
+          "admin_url": "https://admin.gantabyaa.com",
+          "has_web_application": true,
+          "has_mobile_application": true
+        },
+        {
+          "id": "restro",
+          "name": "Restro",
+          "category": "restaurant",
+          "website": "https://restroadmin-ap4f.vercel.app",
+          "has_web_application": true,
+          "has_mobile_application": true
+        },
+        {
+          "id": "ooms",
+          "name": "OOMS",
+          "category": "office_management",
+          "website": "https://ooms.in/",
+          "has_web_application": true,
+          "has_mobile_application": true
+        },
+        {
+          "id": "kivonex-accounts",
+          "name": "Kivonex Accounts",
+          "category": "accounting",
+          "website": "https://kivonex.in/",
+          "has_web_application": true,
+          "has_mobile_application": true
+        },
+        {
+          "id": "onechatting",
+          "name": "OneChatting",
+          "category": "messaging",
+          "website": "https://onechatting.com/",
+          "has_web_application": true,
+          "has_mobile_application": true
+        },
+        {
+          "id": "oneattendance",
+          "name": "OneAttendance",
+          "category": "hrms",
+          "website": "https://oneattendance.in/",
+          "has_web_application": true,
+          "has_mobile_application": true
+        },
+        {
+          "id": "finfiler",
+          "name": "FinFiler",
+          "category": "financial_compliance",
+          "website": "https://finfiler.com/",
+          "has_web_application": true,
+          "has_mobile_application": true
+        }
+      ]
+    }
   },
-  {
-    "id": "business",
-    "name": "Business",
-    "tagline": "For brands ready to grow",
-    "price": "24,999",
-    "currency": "INR",
-    "billing": "one-time",
-    "popular": true,
-    "features": ["Up to 8 custom pages", "Conversion-focused UI", "CMS integration", "Advanced SEO", "30 days support"],
-    "cta": "Start a Project",
-    "gradient": ["#7C3AED", "#A855F7"]
+  "categories": [
+    {
+      "id": "web-development",
+      "name": "Website and Web Application Development",
+      "description": "Websites, portals, dashboards and browser-based software."
+    },
+    {
+      "id": "mobile-development",
+      "name": "Mobile Application Development",
+      "description": "Android, iOS and cross-platform applications."
+    },
+    {
+      "id": "backend-development",
+      "name": "Backend and API Development",
+      "description": "Server-side logic, databases, APIs and integrations."
+    },
+    {
+      "id": "business-software",
+      "name": "Business Software Modules",
+      "description": "Business workflows and industry-specific functionality."
+    },
+    {
+      "id": "integrations",
+      "name": "Third-Party Integrations",
+      "description": "Payment gateways, messaging, maps and external services."
+    },
+    {
+      "id": "design",
+      "name": "UI/UX and Design",
+      "description": "User experience, interface design and branding."
+    },
+    {
+      "id": "deployment",
+      "name": "Deployment and Infrastructure",
+      "description": "Hosting, server setup, deployment and production configuration."
+    },
+    {
+      "id": "maintenance",
+      "name": "Maintenance and Support",
+      "description": "Ongoing support, bug fixing and software improvements."
+    }
+  ],
+  "platforms": [
+    {
+      "id": "website",
+      "name": "Business Website",
+      "price": 8000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Responsive business website with basic pages and contact information.",
+      "estimated_days": {
+        "min": 3,
+        "max": 7
+      }
+    },
+    {
+      "id": "landing-page",
+      "name": "Landing Page",
+      "price": 5000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Single-page marketing or product landing page.",
+      "estimated_days": {
+        "min": 2,
+        "max": 5
+      }
+    },
+    {
+      "id": "web-application",
+      "name": "Web Application",
+      "price": 20000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Interactive browser-based application with business functionality.",
+      "estimated_days": {
+        "min": 10,
+        "max": 25
+      }
+    },
+    {
+      "id": "admin-panel",
+      "name": "Admin Panel",
+      "price": 12000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Administrative interface for managing application data and operations.",
+      "estimated_days": {
+        "min": 5,
+        "max": 12
+      }
+    },
+    {
+      "id": "android-app",
+      "name": "Android Application",
+      "price": 20000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Native or cross-platform Android application with basic functionality.",
+      "estimated_days": {
+        "min": 10,
+        "max": 25
+      }
+    },
+    {
+      "id": "ios-app",
+      "name": "iOS Application",
+      "price": 25000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Native or cross-platform iOS application with basic functionality.",
+      "estimated_days": {
+        "min": 12,
+        "max": 30
+      }
+    },
+    {
+      "id": "cross-platform-app",
+      "name": "Android and iOS Application",
+      "price": 35000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Shared-code mobile application targeting Android and iOS.",
+      "estimated_days": {
+        "min": 15,
+        "max": 35
+      }
+    },
+    {
+      "id": "backend-api",
+      "name": "Backend API and Database",
+      "price": 15000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Backend services, database schema and API endpoints.",
+      "estimated_days": {
+        "min": 7,
+        "max": 20
+      }
+    },
+    {
+      "id": "saas-platform",
+      "name": "SaaS Platform",
+      "price": 50000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Multi-user software platform with configurable business functionality.",
+      "estimated_days": {
+        "min": 30,
+        "max": 90
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "authentication",
+      "name": "User Authentication",
+      "category": "security",
+      "price": 3000,
+      "unit": "module",
+      "description": "Registration, login, logout and password reset.",
+      "estimated_days": {
+        "min": 1,
+        "max": 3
+      }
+    },
+    {
+      "id": "role-permissions",
+      "name": "Role-Based Access Control",
+      "category": "security",
+      "price": 4000,
+      "unit": "module",
+      "description": "Role and permission management for different user types."
+    },
+    {
+      "id": "social-login",
+      "name": "Social Login",
+      "category": "authentication",
+      "price": 3000,
+      "unit": "provider",
+      "description": "Google, Apple or another supported authentication provider."
+    },
+    {
+      "id": "otp-authentication",
+      "name": "OTP Authentication",
+      "category": "authentication",
+      "price": 4000,
+      "unit": "provider",
+      "description": "Phone or email verification using one-time passwords."
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard and Analytics",
+      "category": "interface",
+      "price": 5000,
+      "unit": "module",
+      "description": "Summary cards, charts and business metrics."
+    },
+    {
+      "id": "crud-module",
+      "name": "Data Management Module",
+      "category": "business_logic",
+      "price": 4000,
+      "unit": "module",
+      "description": "Create, read, update and delete operations for one business entity."
+    },
+    {
+      "id": "search-filter",
+      "name": "Search and Filters",
+      "category": "business_logic",
+      "price": 3000,
+      "unit": "module",
+      "description": "Search, filtering, sorting and pagination."
+    },
+    {
+      "id": "file-upload",
+      "name": "File and Image Upload",
+      "category": "business_logic",
+      "price": 2500,
+      "unit": "module",
+      "description": "File upload, validation and storage integration."
+    },
+    {
+      "id": "notifications",
+      "name": "Push Notifications",
+      "category": "communication",
+      "price": 4000,
+      "unit": "module",
+      "description": "Push notifications for supported mobile or web platforms."
+    },
+    {
+      "id": "email-notifications",
+      "name": "Email Notifications",
+      "category": "communication",
+      "price": 2000,
+      "unit": "module",
+      "description": "Transactional email templates and sending integration."
+    },
+    {
+      "id": "sms-notifications",
+      "name": "SMS Notifications",
+      "category": "communication",
+      "price": 3000,
+      "unit": "module",
+      "description": "SMS sending integration and message templates."
+    },
+    {
+      "id": "payment-gateway",
+      "name": "Payment Gateway Integration",
+      "category": "payments",
+      "price": 6000,
+      "unit": "provider",
+      "description": "Integration with one payment gateway and basic payment status handling."
+    },
+    {
+      "id": "pdf-reports",
+      "name": "PDF and Report Generation",
+      "category": "reporting",
+      "price": 4000,
+      "unit": "module",
+      "description": "Generate downloadable reports or documents."
+    },
+    {
+      "id": "excel-export",
+      "name": "Excel Export",
+      "category": "reporting",
+      "price": 3000,
+      "unit": "module",
+      "description": "Export selected business data into spreadsheet format."
+    },
+    {
+      "id": "multi-language",
+      "name": "Multi-Language Support",
+      "category": "localization",
+      "price": 5000,
+      "unit": "module",
+      "description": "Support for additional languages and localized interface text."
+    },
+    {
+      "id": "audit-logs",
+      "name": "Audit Logs",
+      "category": "security",
+      "price": 5000,
+      "unit": "module",
+      "description": "Record important user and administrative actions."
+    },
+    {
+      "id": "advanced-analytics",
+      "name": "Advanced Analytics",
+      "category": "reporting",
+      "price": 10000,
+      "unit": "module",
+      "description": "Advanced reporting, custom metrics and analytical dashboards."
+    },
+    {
+      "id": "real-time",
+      "name": "Real-Time Updates",
+      "category": "communication",
+      "price": 8000,
+      "unit": "module",
+      "description": "Real-time updates using WebSockets or a similar technology."
+    },
+    {
+      "id": "offline-support",
+      "name": "Offline Support",
+      "category": "mobile",
+      "price": 10000,
+      "unit": "module",
+      "description": "Offline data access and synchronization for supported workflows."
+    },
+    {
+      "id": "maps-location",
+      "name": "Maps and Location",
+      "category": "integrations",
+      "price": 6000,
+      "unit": "module",
+      "description": "Maps, geolocation and location-based functionality."
+    }
+  ],
+  "business_modules": [
+    {
+      "id": "employee-attendance",
+      "name": "Employee Attendance",
+      "category": "hrms",
+      "price": 8000,
+      "unit": "module",
+      "description": "Attendance records, check-in and check-out workflows."
+    },
+    {
+      "id": "leave-management",
+      "name": "Leave Management",
+      "category": "hrms",
+      "price": 6000,
+      "unit": "module",
+      "description": "Leave requests, approval workflows and leave balances."
+    },
+    {
+      "id": "payroll",
+      "name": "Payroll Management",
+      "category": "hrms",
+      "price": 12000,
+      "unit": "module",
+      "description": "Salary calculations, payroll records and payslip generation."
+    },
+    {
+      "id": "employee-directory",
+      "name": "Employee Directory",
+      "category": "hrms",
+      "price": 5000,
+      "unit": "module",
+      "description": "Employee profiles, departments and organizational information."
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory Management",
+      "category": "inventory",
+      "price": 10000,
+      "unit": "module",
+      "description": "Products, stock levels and inventory movements."
+    },
+    {
+      "id": "billing",
+      "name": "Billing and Invoicing",
+      "category": "accounting",
+      "price": 8000,
+      "unit": "module",
+      "description": "Invoice creation, payment records and billing workflows."
+    },
+    {
+      "id": "accounting",
+      "name": "Accounting Module",
+      "category": "accounting",
+      "price": 15000,
+      "unit": "module",
+      "description": "Basic accounting entries, ledgers and financial reports."
+    },
+    {
+      "id": "crm",
+      "name": "Customer Relationship Management",
+      "category": "crm",
+      "price": 10000,
+      "unit": "module",
+      "description": "Customer records, lead tracking and follow-up workflows."
+    },
+    {
+      "id": "task-management",
+      "name": "Task and Project Management",
+      "category": "office_management",
+      "price": 8000,
+      "unit": "module",
+      "description": "Task assignment, status tracking and project organization."
+    },
+    {
+      "id": "restaurant-menu",
+      "name": "Restaurant Menu Management",
+      "category": "restaurant",
+      "price": 5000,
+      "unit": "module",
+      "description": "Menu categories, items, prices and availability."
+    },
+    {
+      "id": "restaurant-orders",
+      "name": "Restaurant Order Management",
+      "category": "restaurant",
+      "price": 10000,
+      "unit": "module",
+      "description": "Order creation, processing and order status management."
+    },
+    {
+      "id": "table-reservations",
+      "name": "Table Reservations",
+      "category": "restaurant",
+      "price": 8000,
+      "unit": "module",
+      "description": "Table availability, reservation creation and booking management."
+    },
+    {
+      "id": "travel-packages",
+      "name": "Travel Package Management",
+      "category": "travel",
+      "price": 10000,
+      "unit": "module",
+      "description": "Travel packages, destinations, pricing and itinerary management."
+    },
+    {
+      "id": "booking-reservations",
+      "name": "Booking and Reservation System",
+      "category": "travel",
+      "price": 15000,
+      "unit": "module",
+      "description": "Booking creation, availability and reservation management."
+    },
+    {
+      "id": "customer-messaging",
+      "name": "Customer Messaging",
+      "category": "messaging",
+      "price": 10000,
+      "unit": "module",
+      "description": "Customer conversations, message history and communication workflows."
+    },
+    {
+      "id": "whatsapp-business",
+      "name": "WhatsApp Business Integration",
+      "category": "messaging",
+      "price": 8000,
+      "unit": "provider",
+      "description": "WhatsApp Business API integration and basic message workflows."
+    },
+    {
+      "id": "financial-compliance",
+      "name": "Financial Compliance Module",
+      "category": "financial_compliance",
+      "price": 15000,
+      "unit": "module",
+      "description": "Configurable financial compliance workflows and document management."
+    },
+    {
+      "id": "document-management",
+      "name": "Document Management",
+      "category": "office_management",
+      "price": 8000,
+      "unit": "module",
+      "description": "Document uploads, organization, retrieval and access permissions."
+    }
+  ],
+  "packages": [
+    {
+      "id": "business-website-starter",
+      "name": "Business Website Starter",
+      "category": "website",
+      "price": 8000,
+      "price_type": "fixed_starting_price",
+      "description": "A simple responsive website for a small business.",
+      "includes": [
+        "Responsive website",
+        "Up to 5 standard pages",
+        "Contact form",
+        "Basic SEO setup",
+        "One round of revisions"
+      ],
+      "excludes": [
+        "Custom backend",
+        "Payment gateway",
+        "Advanced animations",
+        "Domain and hosting charges"
+      ],
+      "estimated_days": {
+        "min": 3,
+        "max": 7
+      }
+    },
+    {
+      "id": "business-website-premium",
+      "name": "Business Website Premium",
+      "category": "website",
+      "price": 25000,
+      "price_type": "starting_at",
+      "description": "A larger business website with content management and advanced functionality.",
+      "includes": [
+        "Up to 10 standard pages",
+        "Responsive design",
+        "Basic CMS",
+        "Contact forms",
+        "Basic SEO setup",
+        "Two rounds of revisions"
+      ],
+      "excludes": [
+        "E-commerce functionality",
+        "Custom mobile application",
+        "Third-party subscription costs"
+      ],
+      "estimated_days": {
+        "min": 10,
+        "max": 20
+      }
+    },
+    {
+      "id": "mobile-app-starter",
+      "name": "Mobile App Starter",
+      "category": "mobile",
+      "price": 20000,
+      "price_type": "starting_at",
+      "description": "A basic mobile application for one platform.",
+      "includes": [
+        "Basic mobile interface",
+        "Up to 5 screens",
+        "Basic navigation",
+        "One platform",
+        "Basic testing"
+      ],
+      "excludes": [
+        "Backend development",
+        "Payment integration",
+        "Complex business workflows",
+        "App store fees"
+      ],
+      "estimated_days": {
+        "min": 10,
+        "max": 20
+      }
+    },
+    {
+      "id": "business-mobile-app",
+      "name": "Business Mobile Application",
+      "category": "mobile",
+      "price": 40000,
+      "price_type": "starting_at",
+      "description": "A business application with backend integration and common functionality.",
+      "includes": [
+        "Android application",
+        "Up to 10 screens",
+        "API integration",
+        "Authentication",
+        "Basic notifications",
+        "Testing"
+      ],
+      "excludes": [
+        "iOS application",
+        "Admin panel",
+        "Complex offline functionality",
+        "Third-party service fees"
+      ],
+      "estimated_days": {
+        "min": 20,
+        "max": 40
+      }
+    },
+    {
+      "id": "cross-platform-mobile-app",
+      "name": "Cross-Platform Mobile Application",
+      "category": "mobile",
+      "price": 60000,
+      "price_type": "starting_at",
+      "description": "A shared-code mobile application targeting Android and iOS.",
+      "includes": [
+        "Android and iOS applications",
+        "Up to 10 screens",
+        "API integration",
+        "Authentication",
+        "Basic notifications",
+        "Testing"
+      ],
+      "excludes": [
+        "Backend development",
+        "Admin panel",
+        "Advanced offline synchronization",
+        "App store fees"
+      ],
+      "estimated_days": {
+        "min": 25,
+        "max": 50
+      }
+    },
+    {
+      "id": "business-management-system",
+      "name": "Business Management System",
+      "category": "business_software",
+      "price": 50000,
+      "price_type": "starting_at",
+      "description": "A configurable business management system for small organizations.",
+      "includes": [
+        "Web application",
+        "Admin panel",
+        "Backend API",
+        "Authentication",
+        "Three basic business modules",
+        "Basic reporting"
+      ],
+      "excludes": [
+        "Mobile application",
+        "Advanced analytics",
+        "Third-party integrations",
+        "Data migration"
+      ],
+      "estimated_days": {
+        "min": 30,
+        "max": 60
+      }
+    },
+    {
+      "id": "custom-saas",
+      "name": "Custom SaaS Application",
+      "category": "saas",
+      "price": 100000,
+      "price_type": "starting_at",
+      "description": "A multi-user software product with configurable business functionality.",
+      "includes": [
+        "Web application",
+        "Backend API",
+        "Database",
+        "Authentication",
+        "Basic user roles",
+        "Basic admin panel",
+        "Production deployment"
+      ],
+      "excludes": [
+        "Mobile applications",
+        "Advanced multi-tenancy",
+        "Subscription billing",
+        "Third-party integrations",
+        "Ongoing hosting costs"
+      ],
+      "estimated_days": {
+        "min": 45,
+        "max": 90
+      }
+    }
+  ],
+  "add_ons": [
+    {
+      "id": "ui-ux-design",
+      "name": "UI/UX Design",
+      "price": 5000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Interface design and user experience planning."
+    },
+    {
+      "id": "custom-branding",
+      "name": "Custom Branding",
+      "price": 3000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Basic visual branding and application identity."
+    },
+    {
+      "id": "deployment",
+      "name": "Production Deployment",
+      "price": 4000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Deployment and production configuration."
+    },
+    {
+      "id": "play-store-publishing",
+      "name": "Google Play Store Publishing Assistance",
+      "price": 3000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Application preparation and publishing assistance."
+    },
+    {
+      "id": "app-store-publishing",
+      "name": "Apple App Store Publishing Assistance",
+      "price": 5000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Application preparation and publishing assistance."
+    },
+    {
+      "id": "data-migration",
+      "name": "Data Migration",
+      "price": 5000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Migration of existing data into the new system."
+    },
+    {
+      "id": "performance-optimization",
+      "name": "Performance Optimization",
+      "price": 8000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Performance analysis and optimization."
+    },
+    {
+      "id": "security-review",
+      "name": "Security Review",
+      "price": 10000,
+      "price_type": "starting_at",
+      "unit": "project",
+      "description": "Basic application security review and remediation."
+    }
+  ],
+  "maintenance": {
+    "plans": [
+      {
+        "id": "basic-maintenance",
+        "name": "Basic Maintenance",
+        "price": 3000,
+        "billing_period": "month",
+        "includes": [
+          "Basic bug fixes",
+          "Dependency updates",
+          "Email support"
+        ],
+        "limits": {
+          "support_hours": 2,
+          "response_time_business_days": 3
+        }
+      },
+      {
+        "id": "standard-maintenance",
+        "name": "Standard Maintenance",
+        "price": 8000,
+        "billing_period": "month",
+        "includes": [
+          "Bug fixes",
+          "Dependency updates",
+          "Minor improvements",
+          "Priority support"
+        ],
+        "limits": {
+          "support_hours": 6,
+          "response_time_business_days": 2
+        }
+      },
+      {
+        "id": "premium-maintenance",
+        "name": "Premium Maintenance",
+        "price": 15000,
+        "billing_period": "month",
+        "includes": [
+          "Bug fixes",
+          "Dependency updates",
+          "Minor improvements",
+          "Priority support",
+          "Performance monitoring"
+        ],
+        "limits": {
+          "support_hours": 12,
+          "response_time_business_days": 1
+        }
+      }
+    ],
+    "additional_hourly_rate": 1000,
+    "description": "Maintenance plans cover only the listed support scope. New features and major changes require separate quotations."
   },
-  {
-    "id": "premium",
-    "name": "Premium",
-    "tagline": "Custom products & SaaS",
-    "price": "Custom",
-    "currency": "",
-    "billing": "tailored to scope",
-    "popular": false,
-    "features": ["Custom web application", "Brand and UX strategy", "API integrations", "Analytics dashboard", "Priority support"],
-    "cta": "Request Quote",
-    "gradient": ["#F43F5E", "#F59E0B"]
+  "pricing_rules": {
+    "calculation_method": "base_plus_selected_components",
+    "minimum_project_price": 5000,
+    "rounding_increment": 100,
+    "taxes": {
+      "included": false,
+      "rate": null,
+      "description": "Applicable taxes are calculated separately according to the service provider's tax status."
+    },
+    "discounts": [
+      {
+        "id": "small-project-discount",
+        "minimum_subtotal": 50000,
+        "percentage": 0,
+        "description": "No automatic discount. Discounts may be offered manually."
+      }
+    ],
+    "dependencies": [
+      {
+        "feature_id": "payment-gateway",
+        "requires": [
+          "backend-api"
+        ],
+        "description": "Payment gateway functionality requires backend integration."
+      },
+      {
+        "feature_id": "notifications",
+        "requires": [
+          "backend-api"
+        ],
+        "description": "Server-triggered push notifications require backend functionality."
+      },
+      {
+        "feature_id": "employee-attendance",
+        "requires": [
+          "backend-api"
+        ],
+        "description": "Attendance records require backend storage and processing."
+      },
+      {
+        "feature_id": "booking-reservations",
+        "requires": [
+          "backend-api"
+        ],
+        "description": "Booking functionality requires backend availability and reservation management."
+      }
+    ],
+    "exclusions": [
+      "Domain registration",
+      "Hosting and cloud infrastructure charges",
+      "Third-party API subscription charges",
+      "SMS and WhatsApp message charges",
+      "Payment gateway transaction fees",
+      "App store developer account fees",
+      "Paid software licenses",
+      "Client-provided content and data entry",
+      "Major changes outside the agreed scope"
+    ]
+  },
+  "estimator": {
+    "enabled": true,
+    "allow_custom_quote": true,
+    "allow_feature_selection": true,
+    "allow_platform_selection": true,
+    "allow_package_selection": true,
+    "allow_addons": true,
+    "allow_quantity": true,
+    "allow_custom_requirements": true,
+    "allow_budget_input": true,
+    "allow_timeline_input": true,
+    "allow_contact_submission": true,
+    "estimate_label": "Estimated Project Cost",
+    "final_price_label": "Final quotation after requirement review",
+    "calculation": {
+      "subtotal": "sum(selected platform prices) + sum(selected feature prices) + sum(selected business module prices) + sum(selected add-on prices)",
+      "discount": "subtotal * discount_percentage / 100",
+      "taxable_amount": "subtotal - discount",
+      "tax": "taxable_amount * applicable_tax_rate / 100",
+      "total": "taxable_amount + tax",
+      "rounding": "round total to the nearest configured rounding increment"
+    },
+    "quantity_rules": {
+      "default_quantity": 1,
+      "minimum_quantity": 1,
+      "maximum_quantity": 100,
+      "quantity_multiplier": "unit price * quantity"
+    },
+    "estimate_statuses": [
+      "draft",
+      "estimated",
+      "submitted",
+      "under_review",
+      "quoted",
+      "accepted",
+      "rejected",
+      "expired"
+    ],
+    "estimate_fields": [
+      "selected_package",
+      "selected_platforms",
+      "selected_features",
+      "selected_business_modules",
+      "selected_addons",
+      "quantities",
+      "subtotal",
+      "discount",
+      "tax",
+      "total",
+      "estimated_days",
+      "client_name",
+      "client_email",
+      "client_phone",
+      "project_description",
+      "budget",
+      "preferred_timeline"
+    ]
+  },
+  "quotation": {
+    "payment_terms": [
+      {
+        "stage": "advance",
+        "percentage": 40,
+        "description": "Advance payment before project commencement."
+      },
+      {
+        "stage": "development",
+        "percentage": 40,
+        "description": "Payment after agreed development milestones."
+      },
+      {
+        "stage": "final",
+        "percentage": 20,
+        "description": "Final payment before production handover."
+      }
+    ],
+    "warranty_days": 30,
+    "revision_policy": "Revision limits are defined in the final quotation.",
+    "delivery_policy": "Estimated timelines begin after requirements, content and advance payment are received.",
+    "change_request_policy": "Changes outside the agreed scope may require additional charges and revised delivery dates.",
+    "quotation_expiry_days": 15
   }
-]
+}
