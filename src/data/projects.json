@@ -676,12 +676,78 @@
     "techStack": [
       "Single-page web app"
     ],
-    "thumbnail": "/data/oneattendance/banner/banner.svg",
+    "thumbnail": "/data/oneattendance/banner/dashboard.png",
+    "browserUrl": "https://oneattendance.in/",
     "screenshots": [
       {
-        "src": "/data/oneattendance/screenshots/image1.svg",
-        "alt": "OneAttendance demo screenshot placeholder",
-        "device": "Demo placeholder"
+        "src": "/data/oneattendance/screenshots/01-leave-management.png",
+        "alt": "OneAttendance leave management requests and balances",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/02-break-management.png",
+        "alt": "OneAttendance employee break management",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/03-attendance.png",
+        "alt": "OneAttendance unmarked attendance dashboard",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/04-permissions.png",
+        "alt": "OneAttendance permissions and role management",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/05-onboarding-templates.png",
+        "alt": "OneAttendance staff onboarding templates",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/06-employees.png",
+        "alt": "OneAttendance employee management",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/07-dashboard.png",
+        "alt": "OneAttendance workforce dashboard",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/mobile-dashboard.png",
+        "alt": "OneAttendance mobile app home dashboard",
+        "device": "Android"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/mobile-onboarding-requests.png",
+        "alt": "OneAttendance mobile app onboarding requests",
+        "device": "Android"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/mobile-attendance.png",
+        "alt": "OneAttendance mobile app attendance recording",
+        "device": "Android"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/mobile-reports.png",
+        "alt": "OneAttendance mobile app payroll and attendance reports",
+        "device": "Android"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/mobile-settings.png",
+        "alt": "OneAttendance mobile app account settings",
+        "device": "Android"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/mobile-employee-management.png",
+        "alt": "OneAttendance mobile app employee management",
+        "device": "Android"
+      },
+      {
+        "src": "/data/oneattendance/screenshots/mobile-language-settings.png",
+        "alt": "OneAttendance mobile app language settings",
+        "device": "Android"
       }
     ],
     "links": {
@@ -698,6 +764,11 @@
         "label": "Visit OneAttendance",
         "url": "https://oneattendance.in/",
         "type": "website"
+      },
+      {
+        "label": "Download Android app",
+        "url": "https://play.google.com/store/apps/details?id=in.onesaas.attendance&pcampaignid=web_share",
+        "type": "app"
       }
     ],
     "cta": {
