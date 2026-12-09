@@ -552,12 +552,42 @@
       "Single-page web app",
       "WhatsApp Business API"
     ],
-    "thumbnail": "/data/onechatting/banner/banner.svg",
+    "thumbnail": "/data/onechatting/banner/dashboard.png",
     "screenshots": [
       {
-        "src": "/data/onechatting/screenshots/image1.svg",
-        "alt": "OneChatting demo screenshot placeholder",
-        "device": "Demo placeholder"
+        "src": "/data/onechatting/screenshots/01-live-chat.png",
+        "alt": "OneChatting live customer chat workspace",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/onechatting/screenshots/02-contacts.png",
+        "alt": "OneChatting contacts management",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/onechatting/screenshots/03-canned-replies.png",
+        "alt": "OneChatting canned replies editor",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/onechatting/screenshots/04-configuration.png",
+        "alt": "OneChatting workspace configuration",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/onechatting/screenshots/05-reports.png",
+        "alt": "OneChatting messaging and support reports",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/onechatting/screenshots/06-campaigns.png",
+        "alt": "OneChatting campaign management",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/onechatting/screenshots/07-product-catalogs.png",
+        "alt": "OneChatting WhatsApp product catalogs",
+        "device": "Web App"
       }
     ],
     "links": {
