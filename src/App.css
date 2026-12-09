@@ -122,8 +122,10 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   .detail-hero h1{font-size:42px;letter-spacing:-2px}
   .detail-overview h2{font-size:28px}
 }
-@media(max-width:639px){
+@media(max-width:1023px){
   .navbar{left:8px;right:8px;width:auto;max-width:none;min-width:0;transform:none!important;padding:0 8px}
+}
+@media(max-width:639px){
   .brand{min-width:0;flex:0 1 auto;white-space:nowrap}
   .brand-mark{flex:none}
   .nav-actions{flex:none;min-width:0}
