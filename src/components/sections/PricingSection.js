@@ -70,13 +70,13 @@ function PackageCard({ item, selected, onSelect }) {
       <p>{item.description}</p>
       <div className="package-price">{formatPrice(item.price)}<small> / project</small></div>
       {formatTimeline(item.estimated_days) && <div className="package-time">{formatTimeline(item.estimated_days)} estimated</div>}
-      <details className="package-inclusions" open>
-        <summary>What's included & excluded</summary>
+      <div className="package-inclusions">
+        <h4>What's included & excluded</h4>
         <div className="package-lists">
           <div><b>Included</b>{item.includes.map((feature) => <span key={feature}><FiCheck />{feature}</span>)}</div>
           <div><b>Not included</b>{item.excludes.map((feature) => <span key={feature}>{feature}</span>)}</div>
         </div>
-      </details>
+      </div>
       <button className={`button ${selected ? 'button-secondary' : ''}`} onClick={() => onSelect(selected ? '' : item.id)}>
         {selected ? 'Selected package' : 'Add to estimate'} <FiArrowRight />
       </button>
