@@ -303,12 +303,52 @@
     "techStack": [
       "Cloud web app (single-page application)"
     ],
-    "thumbnail": "/data/ooms/banner/banner.svg",
+    "thumbnail": "/data/ooms/banner/ooms-dashboard.png",
     "screenshots": [
       {
-        "src": "/data/ooms/screenshots/image1.svg",
-        "alt": "OOMS demo screenshot placeholder",
-        "device": "Demo placeholder"
+        "src": "/data/ooms/screenshots/01-finance.png",
+        "alt": "OOMS finance management dashboard",
+        "device": "Web app"
+      },
+      {
+        "src": "/data/ooms/screenshots/02-assistance.png",
+        "alt": "OOMS assistance dashboard",
+        "device": "Web app"
+      },
+      {
+        "src": "/data/ooms/screenshots/03-staff-management.png",
+        "alt": "OOMS staff management dashboard",
+        "device": "Web app"
+      },
+      {
+        "src": "/data/ooms/screenshots/04-executive-summary.png",
+        "alt": "OOMS executive summary dashboard",
+        "device": "Web app"
+      },
+      {
+        "src": "/data/ooms/screenshots/05-mobile-dashboard.png",
+        "alt": "OOMS mobile dashboard",
+        "device": "Android app"
+      },
+      {
+        "src": "/data/ooms/screenshots/06-mobile-finance.png",
+        "alt": "OOMS mobile finance screen",
+        "device": "Android app"
+      },
+      {
+        "src": "/data/ooms/screenshots/07-mobile-tasks.png",
+        "alt": "OOMS mobile tasks screen",
+        "device": "Android app"
+      },
+      {
+        "src": "/data/ooms/screenshots/08-mobile-menu.png",
+        "alt": "OOMS mobile navigation menu",
+        "device": "Android app"
+      },
+      {
+        "src": "/data/ooms/screenshots/09-mobile-profile.png",
+        "alt": "OOMS mobile profile screen",
+        "device": "Android app"
       }
     ],
     "links": {

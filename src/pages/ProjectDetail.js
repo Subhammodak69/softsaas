@@ -22,6 +22,8 @@ export default function ProjectDetail({ theme, toggleTheme }) {
     ? `${project.period.start}${project.period.lastUpdate ? ` — Updated ${project.period.lastUpdate}` : ''}`
     : null;
   const screenshots = project.screenshots || [];
+  const webScreenshots = screenshots.filter((screenshot) => typeof screenshot === 'string' || !/android|mobile/i.test(screenshot.device || ''));
+  const mobileScreenshots = screenshots.filter((screenshot) => typeof screenshot !== 'string' && /android|mobile/i.test(screenshot.device || ''));
   return (
     <>
       <Navbar theme={theme} toggleTheme={toggleTheme} />
@@ -40,18 +42,42 @@ export default function ProjectDetail({ theme, toggleTheme }) {
         <section className="detail-gallery">
           <div className="detail-gallery-heading"><span>Screenshots</span><h2>Inside the project.</h2></div>
           {screenshots.length > 0 ? (
-            <div className="detail-gallery-grid">
-              {screenshots.map((screenshot, screenshotIndex) => {
-                const src = typeof screenshot === 'string' ? screenshot : screenshot.src;
-                const alt = typeof screenshot === 'string' ? `${project.title} screenshot ${screenshotIndex + 1}` : screenshot.alt;
-                return (
-                  <figure key={src}>
-                    <img src={src} alt={alt || `${project.title} screenshot ${screenshotIndex + 1}`} loading="lazy" />
-                    {typeof screenshot !== 'string' && screenshot.device && <figcaption>{screenshot.device}</figcaption>}
-                  </figure>
-                );
-              })}
-            </div>
+            <>
+              {webScreenshots.length > 0 && (
+                <div className="detail-gallery-group">
+                  <h3>Web application</h3>
+                  <div className="detail-gallery-grid detail-gallery-grid-web">
+                    {webScreenshots.map((screenshot, screenshotIndex) => {
+                      const src = typeof screenshot === 'string' ? screenshot : screenshot.src;
+                      const alt = typeof screenshot === 'string' ? `${project.title} web screenshot ${screenshotIndex + 1}` : screenshot.alt;
+                      return (
+                        <figure key={src}>
+                          <img src={src} alt={alt || `${project.title} web screenshot ${screenshotIndex + 1}`} loading="lazy" />
+                          {typeof screenshot !== 'string' && screenshot.device && <figcaption>{screenshot.device}</figcaption>}
+                        </figure>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+              {mobileScreenshots.length > 0 && (
+                <div className="detail-gallery-group">
+                  <h3>Mobile application</h3>
+                  <div className="detail-gallery-grid detail-gallery-grid-mobile">
+                    {mobileScreenshots.map((screenshot, screenshotIndex) => {
+                      const src = screenshot.src;
+                      const alt = screenshot.alt || `${project.title} mobile screenshot ${screenshotIndex + 1}`;
+                      return (
+                        <figure key={src}>
+                          <img src={src} alt={alt} loading="lazy" />
+                          {screenshot.device && <figcaption>{screenshot.device}</figcaption>}
+                        </figure>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+            </>
           ) : (
             <p className="gallery-empty">Project screenshots haven’t been added yet. Add image paths to this project’s <code>screenshots</code> array in <code>src/data/projects.json</code>; store the files under <code>public/data/projects/{project.id}/screenshots/</code>.</p>
           )}
