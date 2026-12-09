@@ -800,7 +800,8 @@
     "techStack": [
       "Single-page web app"
     ],
-    "thumbnail": "/data/finfiler/banner/banner.svg",
+    "thumbnail": "/data/finfiler/banner/dashboard.png",
+    "browserUrl": "https://finfiler.com/",
     "screenshots": [
       {
         "src": "/data/finfiler/screenshots/image1.svg",
