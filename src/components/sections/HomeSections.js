@@ -1,0 +1,71 @@
+import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion';
+import { FiArrowRight, FiArrowUpRight, FiCode, FiPenTool, FiSmartphone, FiShoppingBag, FiLayers, FiLifeBuoy, FiCheck, FiMail, FiMessageCircle, FiExternalLink } from 'react-icons/fi';
+import site from '../../data/site.json';
+import projects from '../../data/projects.json';
+import pricing from '../../data/pricing.json';
+import services from '../../data/services.json';
+
+const serviceIcons = { code: FiCode, design: FiPenTool, mobile: FiSmartphone, cart: FiShoppingBag, brand: FiLayers, support: FiLifeBuoy };
+
+export function SectionTitle({ eyebrow, title, text }) {
+  return <div className="section-title"><div className="eyebrow"><span /> {eyebrow}</div><h2>{title}</h2>{text && <p>{text}</p>}</div>;
+}
+
+export function Hero() {
+  return (
+    <section className="hero section" id="home">
+      <div className="hero-glow glow-one" /><div className="hero-glow glow-two" />
+      <motion.div className="hero-copy" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
+        <div className="eyebrow"><span /> Independent digital team</div>
+        <h1>We build <span className="gradient-text">digital experiences</span> that move brands forward.</h1>
+        <p>{site.heroText}</p>
+        <div className="hero-buttons"><a className="button" href="#projects">View Projects <FiArrowRight /></a><a className="button button-secondary" href="#contact">Get a Quote</a></div>
+      </motion.div>
+      <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.9, rotate: 2 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} transition={{ duration: 0.8, delay: 0.15 }}>
+        <div className="orb orb-one" /><div className="orb orb-two" />
+        <div className="browser">
+          <div className="browser-top"><i /><i /><i /><span>softsaas.dev</span></div>
+          <div className="browser-body"><div className="mini-sidebar"><b /><i /><i /><i /><i /></div><div className="dashboard"><div className="dash-head"><span>Overview</span><b>+24.8%</b></div><div className="chart"><div className="chart-grid" /><svg viewBox="0 0 300 110" preserveAspectRatio="none"><defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8b5cf6" stopOpacity=".55"/><stop offset="1" stopColor="#8b5cf6" stopOpacity="0"/></linearGradient></defs><path d="M0 92 C35 80 45 88 72 62 S115 72 145 42 S190 58 215 28 S265 40 300 12 L300 110 L0 110Z" fill="url(#area)"/><path d="M0 92 C35 80 45 88 72 62 S115 72 145 42 S190 58 215 28 S265 40 300 12" fill="none" stroke="#a78bfa" strokeWidth="4"/></svg></div><div className="dash-cards"><span /><span /><span /></div></div></div>
+        </div>
+        <div className="floating-card card-rating"><span>★</span><div><b>4.9</b><small>Client rating</small></div></div>
+        <div className="floating-card card-growth"><small>Growth</small><b>+42%</b><div className="tiny-bars"><i /><i /><i /><i /></div></div>
+      </motion.div>
+    </section>
+  );
+}
+
+export function Stats() {
+  return <div className="stats-strip">{site.stats.map((stat) => <div key={stat.label}><strong>{stat.value}{stat.suffix}</strong><span>{stat.label}</span></div>)}</div>;
+}
+
+export function Services() {
+  return <section className="section" id="services"><SectionTitle eyebrow="What we do" title={<>Everything you need to <span className="gradient-text">stand out.</span></>} text="From first sketch to final launch, we bring strategy, design and technology together." /><div className="services-grid">{services.map((service, i) => { const Icon = serviceIcons[service.icon]; return <motion.article className="service-card" key={service.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.05 }}><div className="service-icon"><Icon /></div><h3>{service.title}</h3><p>{service.description}</p><FiArrowUpRight className="card-arrow" /></motion.article>; })}</div></section>;
+}
+
+export function ProjectVisual({ project }) {
+  return <div className={`project-visual ${project.visual}`}><div className="mock-browser"><div className="mock-dots"><i /><i /><i /></div><div className="mock-screen"><div className="mock-nav" /><div className="mock-content"><span /><div><i /><i /><i /></div></div></div></div></div>;
+}
+
+export function Projects() {
+  const [filter, setFilter] = useState('All');
+  const filters = ['All', 'Web', 'Mobile', 'E-commerce', 'Brand'];
+  const shown = useMemo(() => filter === 'All' ? projects : projects.filter((p) => p.category.includes(filter) || (filter === 'Web' && p.category === 'Web App')), [filter]);
+  return <section className="section projects-section" id="projects"><SectionTitle eyebrow="Selected work" title={<>Projects we're <span className="gradient-text">proud of.</span></>} /><div className="filter-row">{filters.map((item) => <button className={filter === item ? 'active' : ''} key={item} onClick={() => setFilter(item)}>{item}</button>)}</div><motion.div className="projects-grid" layout><AnimatePresence mode="popLayout">{shown.map((project) => <motion.article layout initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .96 }} className="project-card" key={project.id}><Link to={`/project/${project.id}`} className="project-image"><ProjectVisual project={project} /><div className="project-overlay"><span>View case study <FiArrowRight /></span></div></Link><div className="project-meta"><div><span>{project.category} · {project.year}</span><h3>{project.title}</h3></div>{project.links.live && <a href={project.links.live} target="_blank" rel="noreferrer" aria-label={`Visit ${project.title}`}><FiExternalLink /></a>}</div><div className="tech-row">{project.techStack.slice(0, 3).map((tech) => <span key={tech}>{tech}</span>)}</div></motion.article>)}</AnimatePresence></motion.div></section>;
+}
+
+export function Process() {
+  const steps = [['01','Discuss','We learn about your goals, users and challenges.'],['02','Design','We shape the strategy, interface and visual direction.'],['03','Build','We develop in clear stages with regular updates.'],['04','Deliver','We test, launch and help your team take it forward.']];
+  return <section className="section process-section"><SectionTitle eyebrow="How it works" title={<>A simple process. <span className="gradient-text">Great outcomes.</span></>} /><div className="process-grid">{steps.map((step, i) => <motion.article key={step[0]} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * .08 }}><span className="step-number">{step[0]}</span><div className="step-dot" /><h3>{step[1]}</h3><p>{step[2]}</p></motion.article>)}</div></section>;
+}
+
+export function Pricing() {
+  return <section className="section" id="pricing"><SectionTitle eyebrow="Simple pricing" title={<>Choose a plan that <span className="gradient-text">fits.</span></>} text="Clear starting points, with custom quotes whenever your idea needs something unique." /><div className="pricing-grid">{pricing.map((tier) => <article className={`pricing-card ${tier.popular ? 'popular' : ''}`} key={tier.id}>{tier.popular && <div className="popular-label">Most popular</div>}<h3>{tier.name}</h3><p className="tier-tagline">{tier.tagline}</p><div className="tier-price">{tier.currency && <small>{tier.currency}</small>}<strong>{tier.price}</strong></div><span className="billing">{tier.billing}</span><div className="tier-divider" /><ul>{tier.features.map((feature) => <li key={feature}><FiCheck /> {feature}</li>)}</ul><a className={`button ${tier.popular ? '' : 'button-secondary'}`} href="#contact">{tier.cta} <FiArrowRight /></a></article>)}</div><p className="quote-note">Need something else? <a href="#contact">Request a custom quote</a></p></section>;
+}
+
+export function Contact() {
+  const [sent, setSent] = useState(false);
+  const submit = (event) => { event.preventDefault(); setSent(true); event.currentTarget.reset(); };
+  return <section className="section contact-section" id="contact"><div className="contact-copy"><div className="eyebrow"><span /> Start a project</div><h2>Have an idea? <span className="gradient-text">Let's make it real.</span></h2><p>Tell us a little about your project. We'll get back to you within one business day.</p><div className="contact-links"><a href={`mailto:${site.email}`}><span><FiMail /></span><div><small>Email us</small><b>{site.email}</b></div></a><a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noreferrer"><span><FiMessageCircle /></span><div><small>WhatsApp</small><b>Chat with us</b></div></a></div></div><form className="contact-form" onSubmit={submit}><div className="form-row"><label>Name<input name="name" required placeholder="Your name" /></label><label>Email<input name="email" type="email" required placeholder="you@company.com" /></label></div><div className="form-row"><label>Project type<select name="type" defaultValue=""><option value="" disabled>Select a type</option><option>Website</option><option>Web App</option><option>Mobile App</option><option>Branding</option></select></label><label>Budget<select name="budget" defaultValue=""><option value="" disabled>Select range</option><option>Under ₹10,000</option><option>₹10,000 - ₹25,000</option><option>₹25,000 - ₹50,000</option><option>₹50,000+</option></select></label></div><label>Message<textarea name="message" required minLength="20" placeholder="Tell us about your project, goals and timeline..." /></label><button className="button" type="submit">Send Message <FiArrowRight /></button>{sent && <div className="success-toast">Thanks! Your message is ready for our team.</div>}</form></section>;
+}

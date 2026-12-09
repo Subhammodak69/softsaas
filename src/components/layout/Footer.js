@@ -1,0 +1,23 @@
+import { Link } from 'react-router-dom';
+import { FiArrowRight, FiGithub, FiLinkedin, FiInstagram } from 'react-icons/fi';
+import site from '../../data/site.json';
+
+export default function Footer() {
+  return (
+    <footer>
+      <div className="footer-main">
+        <Link className="brand" to="/"><span className="brand-mark">S</span><span>SoftSaas</span></Link>
+        <p>Independent digital team crafting useful, beautiful products.</p>
+        <div className="socials">
+          <a href={site.social.github} aria-label="GitHub"><FiGithub /></a>
+          <a href={site.social.linkedin} aria-label="LinkedIn"><FiLinkedin /></a>
+          <a href={site.social.instagram} aria-label="Instagram"><FiInstagram /></a>
+        </div>
+      </div>
+      <div className="footer-bottom">
+        <span>© {new Date().getFullYear()} SoftSaas. All rights reserved.</span>
+        <a href="#home">Back to top <FiArrowRight /></a>
+      </div>
+    </footer>
+  );
+}
