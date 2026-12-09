@@ -52,8 +52,8 @@ export default function ProjectDetail({ theme, toggleTheme }) {
                       const src = typeof screenshot === 'string' ? screenshot : screenshot.src;
                       const alt = typeof screenshot === 'string' ? `${project.title} web screenshot ${screenshotIndex + 1}` : screenshot.alt;
                       return (
-                        <figure className="detail-web-figure" key={src}>
-                          <div className="detail-web-laptop">
+                        <figure key={src}>
+                          <div className="detail-laptop-visual">
                             <ProjectVisual
                               project={project}
                               laptopFrame
@@ -77,7 +77,14 @@ export default function ProjectDetail({ theme, toggleTheme }) {
                       const alt = screenshot.alt || `${project.title} desktop screenshot ${screenshotIndex + 1}`;
                       return (
                         <figure key={src}>
-                          <img src={src} alt={alt} loading="lazy" />
+                          <div className="detail-laptop-visual">
+                            <ProjectVisual
+                              project={{ ...project, browserUrl: null, desktopApp: true }}
+                              laptopFrame
+                              thumbnail={src}
+                              imageAlt={alt}
+                            />
+                          </div>
                           {screenshot.device && <figcaption>{screenshot.device}</figcaption>}
                         </figure>
                       );
