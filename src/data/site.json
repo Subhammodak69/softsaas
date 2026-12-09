@@ -3,9 +3,31 @@
   "tagline": "Digital products for ambitious teams",
   "heroText": "We design and build websites, apps and digital brands that turn ideas into growth.",
   "about": "SoftSaas is an independent team of designers and developers helping businesses launch faster, look sharper and scale with confidence.",
-  "email": "hello@softsaas.dev",
-  "phone": "+91 98765 43210",
-  "whatsapp": "919876543210",
+  "email": "modaksubham866@gmail.com",
+  "phone": "+91 9547444749",
+  "address": {
+    "locality": "Balarampur",
+    "city": "Coochbehar",
+    "postalCode": "736134",
+    "country": "India",
+    "mapUrl": "https://maps.google.com/?q=Balarampur%2C+Coochbehar%2C+736134"
+  },
+  "team": [
+    {
+      "name": "Subham Modak",
+      "role": "BCA Graduate",
+      "phone": "+91 9547444749",
+      "email": "modaksubham866@gmail.com",
+      "image": ""
+    },
+    {
+      "name": "Partha Pratim Sutradhar",
+      "role": "BCA Graduate",
+      "phone": "+91 7478653906",
+      "email": "parthasutradhar.tech@gmail.com",
+      "image": ""
+    }
+  ],
   "social": {
     "github": "https://github.com/",
     "linkedin": "https://linkedin.com/",

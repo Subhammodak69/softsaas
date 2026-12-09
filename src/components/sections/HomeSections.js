@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiArrowRight, FiArrowUpRight, FiCode, FiPenTool, FiSmartphone, FiShoppingBag, FiLayers, FiLifeBuoy, FiCheck, FiMail, FiMessageCircle, FiExternalLink } from 'react-icons/fi';
+import { FiArrowRight, FiArrowUpRight, FiCode, FiPenTool, FiSmartphone, FiShoppingBag, FiLayers, FiLifeBuoy, FiCheck, FiMail, FiMapPin, FiPhone, FiExternalLink } from 'react-icons/fi';
 import site from '../../data/site.json';
 import projects from '../../data/projects.json';
 import pricing from '../../data/pricing.json';
@@ -92,5 +92,35 @@ export function Pricing() {
 export function Contact() {
   const [sent, setSent] = useState(false);
   const submit = (event) => { event.preventDefault(); setSent(true); event.currentTarget.reset(); };
-  return <section className="section contact-section" id="contact"><div className="contact-copy"><div className="eyebrow"><span /> Start a project</div><h2>Have an idea? <span className="gradient-text">Let's make it real.</span></h2><p>Tell us a little about your project. We'll get back to you within one business day.</p><div className="contact-links"><a href={`mailto:${site.email}`}><span><FiMail /></span><div><small>Email us</small><b>{site.email}</b></div></a><a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noreferrer"><span><FiMessageCircle /></span><div><small>WhatsApp</small><b>Chat with us</b></div></a></div></div><form className="contact-form" onSubmit={submit}><div className="form-row"><label>Name<input name="name" required placeholder="Your name" /></label><label>Email<input name="email" type="email" required placeholder="you@company.com" /></label></div><div className="form-row"><label>Project type<select name="type" defaultValue=""><option value="" disabled>Select a type</option><option>Website</option><option>Web App</option><option>Mobile App</option><option>Branding</option></select></label><label>Budget<select name="budget" defaultValue=""><option value="" disabled>Select range</option><option>Under ₹10,000</option><option>₹10,000 - ₹25,000</option><option>₹25,000 - ₹50,000</option><option>₹50,000+</option></select></label></div><label>Message<textarea name="message" required minLength="20" placeholder="Tell us about your project, goals and timeline..." /></label><button className="button" type="submit">Send Message <FiArrowRight /></button>{sent && <div className="success-toast">Thanks! Your message is ready for our team.</div>}</form></section>;
+  return (
+    <section className="section contact-section" id="contact">
+      <div className="contact-copy">
+        <div className="eyebrow"><span /> Start a project</div>
+        <h2>Have an idea? <span className="gradient-text">Let's make it real.</span></h2>
+        <p>Tell us a little about your project. We'll get back to you within one business day.</p>
+        <div className="team-contact-list">
+          {site.team.map((member) => (
+            <article className="team-contact-card" key={member.email}>
+              <div className="team-contact-heading">
+                {member.image
+                  ? <img className="team-avatar team-photo" src={member.image} alt={`${member.name}`} />
+                  : <span className="team-avatar">{member.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}</span>}
+                <div><h3>{member.name}</h3><small>{member.role}</small></div>
+              </div>
+              <a href={`tel:${member.phone.replace(/\s/g, '')}`}><FiPhone />{member.phone}</a>
+              <a href={`mailto:${member.email}`}><FiMail />{member.email}</a>
+            </article>
+          ))}
+        </div>
+        <a className="contact-address" href={site.address.mapUrl} target="_blank" rel="noreferrer"><span><FiMapPin /></span><div><small>Based in · Open map</small><b>{site.address.locality}, {site.address.city}, {site.address.postalCode}, {site.address.country}</b></div></a>
+      </div>
+      <form className="contact-form" onSubmit={submit}>
+        <div className="form-row"><label>Name<input name="name" required placeholder="Your name" /></label><label>Email<input name="email" type="email" required placeholder="you@company.com" /></label></div>
+        <div className="form-row"><label>Project type<select name="type" defaultValue=""><option value="" disabled>Select a type</option><option>Website</option><option>Web App</option><option>Mobile App</option><option>Branding</option></select></label><label>Budget<select name="budget" defaultValue=""><option value="" disabled>Select range</option><option>Under ₹10,000</option><option>₹10,000 - ₹25,000</option><option>₹25,000 - ₹50,000</option><option>₹50,000+</option></select></label></div>
+        <label>Message<textarea name="message" required minLength="20" placeholder="Tell us about your project, goals and timeline..." /></label>
+        <button className="button" type="submit">Send Message <FiArrowRight /></button>
+        {sent && <div className="success-toast">Thanks! Your message is ready for our team.</div>}
+      </form>
+    </section>
+  );
 }
