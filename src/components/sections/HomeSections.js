@@ -44,8 +44,8 @@ export function Services() {
   return <section className="section" id="services"><SectionTitle eyebrow="What we do" title={<>Everything you need to <span className="gradient-text">stand out.</span></>} text="From first sketch to final launch, we bring strategy, design and technology together." /><div className="services-grid">{services.map((service, i) => { const Icon = serviceIcons[service.icon]; return <motion.article className="service-card" key={service.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.05 }}><div className="service-icon"><Icon /></div><h3>{service.title}</h3><p>{service.description}</p><FiArrowUpRight className="card-arrow" /></motion.article>; })}</div></section>;
 }
 
-export function ProjectVisual({ project, laptopFrame = false }) {
-  if (laptopFrame && (project.browserUrl || project.desktopApp) && project.thumbnail && project.thumbnail !== '/') {
+export function ProjectVisual({ project, laptopFrame = false, thumbnail = project.thumbnail, imageAlt }) {
+  if (laptopFrame && (project.browserUrl || project.desktopApp) && thumbnail && thumbnail !== '/') {
     return (
       <div className={`project-visual ${project.visual}`}>
         <div className="project-laptop" aria-label={`${project.title} displayed in a laptop ${project.desktopApp ? 'app window' : 'browser'}`}>
@@ -59,7 +59,7 @@ export function ProjectVisual({ project, laptopFrame = false }) {
                 </div>
               )}
               <div className="laptop-display">
-                <img src={project.thumbnail} alt={`${project.title} ${project.desktopApp ? 'desktop app' : 'website'}`} />
+                <img src={thumbnail} alt={imageAlt || `${project.title} ${project.desktopApp ? 'desktop app' : 'website'}`} />
               </div>
             </div>
           </div>
@@ -70,8 +70,8 @@ export function ProjectVisual({ project, laptopFrame = false }) {
   }
   return (
     <div className={`project-visual ${project.visual}`}>
-      {project.thumbnail && project.thumbnail !== '/'
-        ? <img src={project.thumbnail} alt={`${project.title} project banner`} />
+      {thumbnail && thumbnail !== '/'
+        ? <img src={thumbnail} alt={imageAlt || `${project.title} project banner`} />
         : <div className="mock-browser"><div className="mock-dots"><i /><i /><i /></div><div className="mock-screen"><div className="mock-nav" /><div className="mock-content"><span /><div><i /><i /><i /></div></div></div></div>}
     </div>
   );

@@ -52,8 +52,15 @@ export default function ProjectDetail({ theme, toggleTheme }) {
                       const src = typeof screenshot === 'string' ? screenshot : screenshot.src;
                       const alt = typeof screenshot === 'string' ? `${project.title} web screenshot ${screenshotIndex + 1}` : screenshot.alt;
                       return (
-                        <figure key={src}>
-                          <img src={src} alt={alt || `${project.title} web screenshot ${screenshotIndex + 1}`} loading="lazy" />
+                        <figure className="detail-web-figure" key={src}>
+                          <div className="detail-web-laptop">
+                            <ProjectVisual
+                              project={project}
+                              laptopFrame
+                              thumbnail={src}
+                              imageAlt={alt || `${project.title} web screenshot ${screenshotIndex + 1}`}
+                            />
+                          </div>
                           {typeof screenshot !== 'string' && screenshot.device && <figcaption>{screenshot.device}</figcaption>}
                         </figure>
                       );
