@@ -334,6 +334,14 @@
       "description": "SMS sending integration and message templates."
     },
     {
+      "id": "whatsapp-api",
+      "name": "WhatsApp API Integration",
+      "category": "communication",
+      "price": 8000,
+      "unit": "provider",
+      "description": "WhatsApp Business API messaging and notification integration. Provider message charges are billed separately."
+    },
+    {
       "id": "payment-gateway",
       "name": "Payment Gateway Integration",
       "category": "payments",
@@ -526,14 +534,6 @@
       "price": 10000,
       "unit": "module",
       "description": "Customer conversations, message history and communication workflows."
-    },
-    {
-      "id": "whatsapp-business",
-      "name": "WhatsApp Business Integration",
-      "category": "messaging",
-      "price": 8000,
-      "unit": "provider",
-      "description": "WhatsApp Business API integration and basic message workflows."
     },
     {
       "id": "financial-compliance",
