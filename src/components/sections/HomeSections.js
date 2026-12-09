@@ -66,7 +66,7 @@ export function Projects() {
                 <div className="project-meta">
                   <div><span>{project.category}{project.year ? ` · ${project.year}` : ''}{project.status ? ` · ${project.status}` : ''}</span><h3>{project.title}</h3></div>
                   <div className="project-actions">
-                    {appLink && <a href={appLink.url} target="_blank" rel="noreferrer" aria-label={`Download ${project.title} app`} title="Google Play"><FiSmartphone /></a>}
+                    {appLink && <a href={appLink.url} target="_blank" rel="noreferrer" aria-label={appLink.label || `Open ${project.title}`} title={appLink.type === 'app' ? appLink.label : 'App'}><FiSmartphone /></a>}
                     {project.links.live && <a href={project.links.live} target="_blank" rel="noreferrer" aria-label={`Visit ${project.title}`}><FiExternalLink /></a>}
                   </div>
                 </div>
