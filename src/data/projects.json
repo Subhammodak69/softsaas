@@ -553,6 +553,7 @@
       "WhatsApp Business API"
     ],
     "thumbnail": "/data/onechatting/banner/dashboard.png",
+    "browserUrl": "https://onechatting.com/",
     "screenshots": [
       {
         "src": "/data/onechatting/screenshots/01-live-chat.png",
