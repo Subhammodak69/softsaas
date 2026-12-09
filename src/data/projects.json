@@ -68,12 +68,38 @@
       "VPS deployment"
     ],
     "architecture": "React single-page admin app talking to a versioned REST API (/api/v1) with a Socket.IO realtime connection. A GitHub Actions workflow connects to a VPS over SSH, pulls the latest main branch, runs npm ci and builds the app on every push.",
-    "thumbnail": "/data/gantabyaa/banner/banner.svg",
+    "thumbnail": "/data/gantabyaa/banner/gantabyaa-dashboard.png",
+    "browserUrl": "https://gantabyaa.com",
     "screenshots": [
       {
-        "src": "/data/gantabyaa/screenshots/image1.svg",
-        "alt": "Gantabyaa demo screenshot placeholder",
-        "device": "Demo placeholder"
+        "src": "/data/gantabyaa/screenshots/dashboard.png",
+        "alt": "Gantabyaa home page and tour search",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/02-tour-packages.png",
+        "alt": "Gantabyaa tour packages and holiday search",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/03-destinations.png",
+        "alt": "Gantabyaa destination catalog",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/04-leaderboard.png",
+        "alt": "Gantabyaa traveler leaderboard and community statistics",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/05-tour-results.png",
+        "alt": "Gantabyaa tour search results",
+        "device": "Web App"
+      },
+      {
+        "src": "/data/gantabyaa/screenshots/06-tour-details.png",
+        "alt": "Gantabyaa tour details page",
+        "device": "Web App"
       }
     ],
     "links": {
