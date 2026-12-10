@@ -6,6 +6,7 @@ import ServicesPage from './pages/ServicesPage';
 import PricingPage from './pages/PricingPage';
 import ProjectsPage from './pages/ProjectsPage';
 import ContactPage from './pages/ContactPage';
+import Seo from './components/Seo';
 import './App.css';
 
 function ScrollToTop() {
@@ -25,6 +26,7 @@ function App() {
   const toggleTheme = () => setTheme((value) => value === 'dark' ? 'light' : 'dark');
   return (
     <BrowserRouter>
+      <Seo />
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home theme={theme} toggleTheme={toggleTheme} />} />
