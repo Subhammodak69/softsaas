@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { FiArrowRight, FiArrowUpRight, FiMenu, FiSun, FiMoon } from 'react-icons/fi';
 
 function useScrollEffects() {
@@ -23,6 +23,7 @@ function useScrollEffects() {
 
 export default function Navbar({ theme, toggleTheme }) {
   const [open, setOpen] = useState(false);
+  const location = useLocation();
   const navbarRef = useRef(null);
   const menuRef = useRef(null);
   const { hidden, progress } = useScrollEffects();
@@ -43,6 +44,10 @@ export default function Navbar({ theme, toggleTheme }) {
     ['Pricing', '/pricing/'],
     ['Contact', '/contact/']
   ];
+  const isActivePath = (path) => {
+    if (path === '/') return location.pathname === '/';
+    return location.pathname.startsWith(path) || (path === '/projects/' && location.pathname.startsWith('/project/'));
+  };
   return (
     <>
       <div className="scroll-progress" style={{ width: `${progress}%` }} />
@@ -51,7 +56,7 @@ export default function Navbar({ theme, toggleTheme }) {
           <span className="brand-mark">S</span><span>SoftSaas</span>
         </Link>
         <div className="nav-links">
-          {links.map(([label, path]) => <Link key={label} to={path}>{label}</Link>)}
+          {links.map(([label, path]) => <NavLink key={label} to={path} className={isActivePath(path) ? 'active' : ''}>{label}</NavLink>)}
         </div>
         <div className="nav-actions">
           <button className="icon-button" onClick={toggleTheme} aria-label="Toggle theme">
@@ -65,7 +70,7 @@ export default function Navbar({ theme, toggleTheme }) {
         {open && (
           <motion.div ref={menuRef} id="mobile-navigation" className="mobile-menu" initial={{ opacity: 0, y: '-100%' }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: '-100%' }}>
             <div className="mobile-links">
-              {links.map(([label, path], i) => <motion.div key={label} initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.05 }}><Link to={path} onClick={() => setOpen(false)}>{label}<FiArrowUpRight /></Link></motion.div>)}
+              {links.map(([label, path], i) => <motion.div key={label} initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.05 }}><NavLink to={path} className={isActivePath(path) ? 'active' : ''} onClick={() => setOpen(false)}>{label}<FiArrowUpRight /></NavLink></motion.div>)}
             </div>
           </motion.div>
         )}

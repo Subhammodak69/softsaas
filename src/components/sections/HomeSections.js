@@ -93,7 +93,7 @@ export function Projects() {
               <motion.article layout initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .96 }} className="project-card" key={project.id}>
                 <Link to={`/project/${project.id}/`} className="project-image"><ProjectVisual project={project} laptopFrame /><div className="project-overlay"><span>View case study <FiArrowRight /></span></div></Link>
                 <div className="project-meta">
-                  <div><span>{project.category}{project.year ? ` · ${project.year}` : ''}{project.status ? ` · ${project.status}` : ''}</span><h3>{project.title}</h3></div>
+                  <div><span>{project.category}{project.year ? ` · ${project.year}` : ''}{project.status ? ` · ${project.status}` : ''}</span><h3><Link to={`/project/${project.id}/`} aria-label={`View ${project.title} project details`}>{project.title}</Link></h3></div>
                   <div className="project-actions">
                     {appLink && <a href={appLink.url} target="_blank" rel="noreferrer" aria-label={appLink.label || `Open ${project.title}`} title={appLink.type === 'app' ? appLink.label : 'App'}><FiSmartphone /></a>}
                     {project.links.live && <a href={project.links.live} target="_blank" rel="noreferrer" aria-label={`Visit ${project.title}`}><FiExternalLink /></a>}

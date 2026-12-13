@@ -6,7 +6,7 @@ export default function ProjectsPage({ theme, toggleTheme }) {
   return (
     <>
       <Navbar theme={theme} toggleTheme={toggleTheme} />
-      <main><Projects /></main>
+      <main className="projects-page"><Projects /></main>
       <Footer />
     </>
   );
